@@ -1,10 +1,10 @@
 {
-    "version": "0.18.1-042",
-    "tag": "v0.18.1-beta.042",
-    "asset": "docdosum-setup-0.18.1-042.exe",
-    "sha256": "5a2da8e58aa713656af7b844e66230b6cc88c58b4a2b9fe9567470bd97342214",
-    "size": 41897649,
-    "released": "2026-11-27",
+    "version": "0.18.1-043",
+    "tag": "v0.18.1-beta.043",
+    "asset": "docdosum-setup-0.18.1-043.exe",
+    "sha256": "cdb2b06f605140d90c3526818252c5a965c5b62eb7be3def51ef3421d05dd5f9",
+    "size": 28373259,
+    "released": "2026-12-01",
     "prerelease": true,
-    "sig": "j4+tWjaqkn2fqDz97DqslKY4Qdr5OWD0Utlvwfpm1IFvQG99eGoDGgH26P9MxUdPgfv7XfKnB8xgnjC+wsu+CA=="
+    "sig": "4TQL74rp3wfeJuopDEVfy6a1RlDpewQrfsZIRgYQsrfE7ovCtdb5zwqGi8CT1QCQLGVsY0fM3N4AsiuATXWmAA=="
 }
