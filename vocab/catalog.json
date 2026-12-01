@@ -1,20 +1,54 @@
 {
 "catalog": {
   "version": 1,
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "entries": [
     {
-      "id": "docdosum-sample",
-      "title": "예시 체계",
+      "id": "docdosum-industry",
+      "title": "산업 분야",
       "publisher": "[독도-섬ᴷᴿ]",
-      "description": "가져오기를 확인하는 작은 예시입니다 (개념 3).",
-      "home": "https://github.com/newshure/docdosum/blob/main/vocab/sample.ttl",
+      "description": "일이 속한 산업으로 나눕니다: 금융(은행·증권·보험) · 제조(화학·전자·전기·기계·자동차) · 건설 · 유통 · 정보통신 · 금융 · 보건 · 공공 등. KSIC 뼈대, ISIC 대분류 대응.",
+      "home": "https://github.com/newshure/docdosum/blob/main/vocab/README.md",
       "mode": "apply",
       "version": "1",
-      "url": "https://raw.githubusercontent.com/newshure/docdosum/main/vocab/sample.ttl",
-      "sha256": "025d506791b8ff5ded8d59b6e77b0bf6ddd7928405ba09fffa07aa0e3fd113dd",
-      "size": 1315,
-      "concepts": 3,
+      "url": "https://raw.githubusercontent.com/newshure/docdosum/main/vocab/industry.ttl",
+      "sha256": "52b107ed1ac5c0b47cec50e5d2cf52ca6070a171750735ab45a742ece677a585",
+      "size": 21854,
+      "concepts": 70,
+      "langs": [
+        "ko",
+        "en"
+      ]
+    },
+    {
+      "id": "docdosum-doc-type",
+      "title": "업무 문서 종류",
+      "publisher": "[독도-섬ᴷᴿ]",
+      "description": "문서의 꼴로 나눕니다: 계약 · 거래 · 회의 · 보고(제안서·보고서·BMT) · 기획(제안요청서) · 결재 · 대외 · 규정 · 설명 · 인사(이력서) · 증빙 문서.",
+      "home": "https://github.com/newshure/docdosum/blob/main/vocab/README.md",
+      "mode": "apply",
+      "version": "2",
+      "url": "https://raw.githubusercontent.com/newshure/docdosum/main/vocab/doc-type.ttl",
+      "sha256": "aaa8b9125e4010cd18df511e46a2e0cd33bfd6d318904501e3d76a5f8f8ab19c",
+      "size": 14230,
+      "concepts": 44,
+      "langs": [
+        "ko",
+        "en"
+      ]
+    },
+    {
+      "id": "docdosum-system-type",
+      "title": "IT 시스템·솔루션 종류",
+      "publisher": "[독도-섬ᴷᴿ]",
+      "description": "업무에 쓰는 정보 시스템으로 나눕니다: ERP · CRM · 그룹웨어 · SCM · MES · 문서관리 · 데이터·분석(BI) · 협업 · 인프라(클라우드) · 보안.",
+      "home": "https://github.com/newshure/docdosum/blob/main/vocab/README.md",
+      "mode": "apply",
+      "version": "1",
+      "url": "https://raw.githubusercontent.com/newshure/docdosum/main/vocab/system-type.ttl",
+      "sha256": "08bd427bbd9e35e59c8109e20e1b66d6de0b1017fe4355d5938260a7c921abda",
+      "size": 13867,
+      "concepts": 43,
       "langs": [
         "ko",
         "en"
@@ -22,5 +56,5 @@
     }
   ]
 },
-"sig": "7F4LUkpRfPHp06pZBAdVJQvIlO0OkHylAp7EOLKS8ZJY3hUUpJyvAYIYtS+2h7ZS58oN8EVFB7yfMcQiA3v9CQ=="
+"sig": "2xBYEVWr1emJmRBD7sKl6QGJYT7sVPMzsQ4UAg5Df3uNpU3Fk6NoX/4UQAPGVxnc6sFfxDHPYE4ap00noywVAA=="
 }
