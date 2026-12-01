@@ -1,0 +1,162 @@
+# [독도-섬ᴷᴿ] 업무 문서 종류 (판 2, 2026-12-02 — 제안요청서 · 벤치마크 테스트 · 요구사항 정의서 추가)
+# 문서의 꼴(무엇을 하는 문서인가)로 나눈 태그 체계입니다. 독도-섬이 새로 지은 이름 · 설명입니다.
+# 참고한 것 (내용은 옮기지 않고 같은 뜻의 주소만 잇습니다):
+#   Wikidata (CC0) 문서 종류 항목 — skos:exactMatch / closeMatch
+#   행정업무의 운영 및 혁신에 관한 규정 제4조 (공문서의 종류) — 공문 쓰는 때
+# 구조 규칙: W3C SKOS Reference (2009), ISO 25964 의 원칙 (개념마다 대표 이름 하나 · 상위 개념 하나).
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix dt: <https://github.com/newshure/docdosum/blob/main/vocab/doc-type.ttl#> .
+
+dt: a skos:ConceptScheme ;
+  skos:prefLabel "업무 문서 종류"@ko , "Business document types"@en ;
+  dct:creator "[독도-섬ᴷᴿ]" ;
+  dct:issued "2026-11-20" ;
+  dct:source <https://www.wikidata.org/wiki/Wikidata:Copyright> .
+
+# ---- 1. 계약 문서 ----
+dt:agreements a skos:Concept ; skos:inScheme dt: ; skos:topConceptOf dt: ; skos:notation "DT-1" ;
+  skos:prefLabel "계약 문서"@ko , "Agreement documents"@en ;
+  skos:scopeNote "당사자 사이의 약속 · 권리 · 의무를 정한 문서"@ko .
+dt:contract a skos:Concept ; skos:inScheme dt: ; skos:broader dt:agreements ; skos:notation "DT-1.1" ;
+  skos:prefLabel "계약서"@ko , "Contract"@en ; skos:altLabel "약정서"@ko , "계약 서류"@ko ;
+  skos:scopeNote "서명한 계약의 본문 · 부속 서류"@ko ; skos:closeMatch wd:Q93288 .
+dt:mou a skos:Concept ; skos:inScheme dt: ; skos:broader dt:agreements ; skos:notation "DT-1.2" ;
+  skos:prefLabel "협약서"@ko , "Memorandum of understanding"@en ; skos:altLabel "양해각서"@ko , "MOU"@ko , "협정서"@ko ;
+  skos:scopeNote "기관 · 회사 사이의 협력 약속 (법적 구속이 약한 것 포함)"@ko .
+dt:nda a skos:Concept ; skos:inScheme dt: ; skos:broader dt:agreements ; skos:notation "DT-1.3" ;
+  skos:prefLabel "비밀유지계약서"@ko , "Non-disclosure agreement"@en ; skos:altLabel "NDA"@ko , "비밀유지 서약서"@ko ;
+  skos:scopeNote "알게 된 정보를 밖에 알리지 않기로 한 약속"@ko .
+dt:poa a skos:Concept ; skos:inScheme dt: ; skos:broader dt:agreements ; skos:notation "DT-1.4" ;
+  skos:prefLabel "위임장"@ko , "Power of attorney"@en ;
+  skos:scopeNote "다른 사람에게 일을 맡긴다는 증명"@ko .
+
+# ---- 2. 거래 문서 ----
+dt:trade a skos:Concept ; skos:inScheme dt: ; skos:topConceptOf dt: ; skos:notation "DT-2" ;
+  skos:prefLabel "거래 문서"@ko , "Transaction documents"@en ;
+  skos:scopeNote "사고팔기 · 대금 주고받기에 쓰는 문서"@ko .
+dt:quotation a skos:Concept ; skos:inScheme dt: ; skos:broader dt:trade ; skos:notation "DT-2.1" ;
+  skos:prefLabel "견적서"@ko , "Quotation"@en ; skos:altLabel "견적"@ko ;
+  skos:scopeNote "주문 전에 값 · 조건을 미리 알리는 문서"@ko ; skos:exactMatch wd:Q940607 .
+dt:purchase-order a skos:Concept ; skos:inScheme dt: ; skos:broader dt:trade ; skos:notation "DT-2.2" ;
+  skos:prefLabel "발주서"@ko , "Purchase order"@en ; skos:altLabel "구매 주문서"@ko , "주문서"@ko ;
+  skos:scopeNote "사는 쪽이 물건 · 용역을 주문하는 문서"@ko ; skos:exactMatch wd:Q643327 .
+dt:delivery-note a skos:Concept ; skos:inScheme dt: ; skos:broader dt:trade ; skos:notation "DT-2.3" ;
+  skos:prefLabel "거래명세서"@ko , "Delivery note"@en ; skos:altLabel "납품서"@ko , "명세표"@ko ;
+  skos:scopeNote "보낸 물건 · 수량 · 값을 적어 함께 주는 문서"@ko .
+dt:invoice a skos:Concept ; skos:inScheme dt: ; skos:broader dt:trade ; skos:notation "DT-2.4" ;
+  skos:prefLabel "청구서"@ko , "Invoice"@en ; skos:altLabel "송장"@ko , "인보이스"@ko ;
+  skos:scopeNote "대금을 달라고 요청하는 문서"@ko ; skos:exactMatch wd:Q190581 .
+dt:tax-invoice a skos:Concept ; skos:inScheme dt: ; skos:broader dt:trade ; skos:notation "DT-2.5" ;
+  skos:prefLabel "세금계산서"@ko , "Tax invoice"@en ; skos:altLabel "전자세금계산서"@ko ;
+  skos:scopeNote "부가가치세 거래를 증명하는 계산서"@ko .
+dt:receipt a skos:Concept ; skos:inScheme dt: ; skos:broader dt:trade ; skos:notation "DT-2.6" ;
+  skos:prefLabel "영수증"@ko , "Receipt"@en ; skos:altLabel "영수증빙"@ko ;
+  skos:scopeNote "돈을 받았다 · 냈다는 증빙"@ko ; skos:exactMatch wd:Q330190 .
+
+# ---- 3. 회의 · 보고 문서 ----
+dt:reporting a skos:Concept ; skos:inScheme dt: ; skos:topConceptOf dt: ; skos:notation "DT-3" ;
+  skos:prefLabel "회의 · 보고 문서"@ko , "Meeting and report documents"@en ;
+  skos:scopeNote "일의 경과 · 결과를 남기거나 알리는 문서"@ko .
+dt:minutes a skos:Concept ; skos:inScheme dt: ; skos:broader dt:reporting ; skos:notation "DT-3.1" ;
+  skos:prefLabel "회의록"@ko , "Minutes"@en ; skos:altLabel "회의 결과"@ko ;
+  skos:scopeNote "회의에서 나온 이야기 · 정한 것"@ko ; skos:exactMatch wd:Q2085515 .
+dt:report a skos:Concept ; skos:inScheme dt: ; skos:broader dt:reporting ; skos:notation "DT-3.2" ;
+  skos:prefLabel "보고서"@ko , "Report"@en ; skos:altLabel "결과 보고서"@ko ;
+  skos:scopeNote "조사 · 일의 결과를 정리해 알리는 문서"@ko ; skos:exactMatch wd:Q10870555 .
+dt:trip-report a skos:Concept ; skos:inScheme dt: ; skos:broader dt:report ; skos:notation "DT-3.2.1" ;
+  skos:prefLabel "출장 보고서"@ko , "Business trip report"@en ; skos:altLabel "출장 결과"@ko ;
+  skos:scopeNote "출장에서 한 일 · 알게 된 것"@ko .
+dt:study-report a skos:Concept ; skos:inScheme dt: ; skos:broader dt:report ; skos:notation "DT-3.2.2" ;
+  skos:prefLabel "조사 보고서"@ko , "Research report"@en ; skos:altLabel "분석 보고서"@ko , "검토 보고서"@ko ;
+  skos:scopeNote "어떤 문제를 조사 · 분석한 결과"@ko .
+dt:periodic-report a skos:Concept ; skos:inScheme dt: ; skos:broader dt:report ; skos:notation "DT-3.2.3" ;
+  skos:prefLabel "정기 보고"@ko , "Periodic report"@en ; skos:altLabel "주간 보고"@ko , "월간 보고"@ko , "업무 보고"@ko ;
+  skos:scopeNote "주 · 달 · 분기마다 내는 보고"@ko .
+dt:work-log a skos:Concept ; skos:inScheme dt: ; skos:broader dt:reporting ; skos:notation "DT-3.3" ;
+  skos:prefLabel "업무 일지"@ko , "Work log"@en ; skos:altLabel "작업 일지"@ko , "일일 보고"@ko ;
+  skos:scopeNote "날마다 한 일을 적은 기록"@ko .
+dt:bmt a skos:Concept ; skos:inScheme dt: ; skos:broader dt:reporting ; skos:notation "DT-3.4" ;
+  skos:prefLabel "벤치마크 테스트 보고서"@ko , "Benchmark test report"@en ; skos:altLabel "BMT"@ko , "성능 평가 보고서"@ko , "성능 시험 결과"@ko ;
+  skos:scopeNote "제품 · 시스템의 성능을 시험해 비교한 결과 보고서 (도입 평가에 쓰임)"@ko .
+
+# ---- 4. 기획 · 결재 문서 ----
+dt:planning a skos:Concept ; skos:inScheme dt: ; skos:topConceptOf dt: ; skos:notation "DT-4" ;
+  skos:prefLabel "기획 · 결재 문서"@ko , "Planning and approval documents"@en ;
+  skos:scopeNote "할 일을 정하고 허락을 받는 문서"@ko .
+dt:plan a skos:Concept ; skos:inScheme dt: ; skos:broader dt:planning ; skos:notation "DT-4.1" ;
+  skos:prefLabel "기획안"@ko , "Plan"@en ; skos:altLabel "기획서"@ko , "계획서"@ko ;
+  skos:scopeNote "무엇을 어떻게 할지 정리한 문서"@ko .
+dt:proposal a skos:Concept ; skos:inScheme dt: ; skos:broader dt:planning ; skos:notation "DT-4.2" ;
+  skos:prefLabel "제안서"@ko , "Proposal"@en ; skos:altLabel "제안 요청서 응답"@ko ;
+  skos:scopeNote "상대에게 일 · 사업을 하자고 내미는 문서"@ko .
+dt:business-plan a skos:Concept ; skos:inScheme dt: ; skos:broader dt:planning ; skos:notation "DT-4.3" ;
+  skos:prefLabel "사업계획서"@ko , "Business plan"@en ;
+  skos:scopeNote "사업의 목표 · 방법 · 돈 계획"@ko ; skos:exactMatch wd:Q208034 .
+dt:approval a skos:Concept ; skos:inScheme dt: ; skos:broader dt:planning ; skos:notation "DT-4.4" ;
+  skos:prefLabel "품의서"@ko , "Request for approval"@en ; skos:altLabel "기안문"@ko , "결재 문서"@ko , "품의"@ko ;
+  skos:scopeNote "윗사람의 결재를 받으려고 올리는 문서"@ko .
+dt:rfp a skos:Concept ; skos:inScheme dt: ; skos:broader dt:planning ; skos:notation "DT-4.5" ;
+  skos:prefLabel "제안요청서"@ko , "Request for proposal"@en ; skos:altLabel "RFP"@ko , "입찰 제안요청"@ko ;
+  skos:scopeNote "발주하는 쪽이 원하는 것을 적어 제안을 요청하는 문서 (제안서를 받기 위한 것)"@ko .
+
+# ---- 5. 대외 · 알림 문서 ----
+dt:communication a skos:Concept ; skos:inScheme dt: ; skos:topConceptOf dt: ; skos:notation "DT-5" ;
+  skos:prefLabel "대외 · 알림 문서"@ko , "Correspondence and notices"@en ;
+  skos:scopeNote "밖이나 여러 사람에게 알리고 주고받는 문서"@ko .
+dt:official-letter a skos:Concept ; skos:inScheme dt: ; skos:broader dt:communication ; skos:notation "DT-5.1" ;
+  skos:prefLabel "공문"@ko , "Official letter"@en ; skos:altLabel "공문서"@ko , "시행문"@ko ;
+  skos:scopeNote "기관 이름으로 주고받는 정식 문서 (법규 · 지시 · 공고 · 비치 · 민원 · 일반 문서)"@ko .
+dt:notice a skos:Concept ; skos:inScheme dt: ; skos:broader dt:communication ; skos:notation "DT-5.2" ;
+  skos:prefLabel "공지"@ko , "Notice"@en ; skos:altLabel "공지사항"@ko , "안내문"@ko , "고시"@ko ;
+  skos:scopeNote "여러 사람에게 알리는 글"@ko ; skos:closeMatch wd:Q7063001 .
+dt:press-release a skos:Concept ; skos:inScheme dt: ; skos:broader dt:communication ; skos:notation "DT-5.3" ;
+  skos:prefLabel "보도자료"@ko , "Press release"@en ; skos:altLabel "프레스 릴리스"@ko ;
+  skos:scopeNote "언론에 내는 알림"@ko ; skos:exactMatch wd:Q207184 .
+dt:letter a skos:Concept ; skos:inScheme dt: ; skos:broader dt:communication ; skos:notation "DT-5.4" ;
+  skos:prefLabel "서신"@ko , "Letter"@en ; skos:altLabel "편지"@ko ;
+  skos:scopeNote "사람 · 기관에게 보내는 편지"@ko ; skos:exactMatch wd:Q133492 .
+dt:memo a skos:Concept ; skos:inScheme dt: ; skos:broader dt:communication ; skos:notation "DT-5.5" ;
+  skos:prefLabel "메모"@ko , "Memo"@en ; skos:altLabel "비망록"@ko , "업무 연락"@ko ;
+  skos:scopeNote "짧게 적어 전하거나 남긴 글"@ko ; skos:exactMatch wd:Q660651 .
+
+# ---- 6. 규정 · 설명 문서 ----
+dt:reference a skos:Concept ; skos:inScheme dt: ; skos:topConceptOf dt: ; skos:notation "DT-6" ;
+  skos:prefLabel "규정 · 설명 문서"@ko , "Rules and reference documents"@en ;
+  skos:scopeNote "따라야 할 기준 · 쓰는 법을 적은 문서"@ko .
+dt:regulation a skos:Concept ; skos:inScheme dt: ; skos:broader dt:reference ; skos:notation "DT-6.1" ;
+  skos:prefLabel "규정"@ko , "Regulation"@en ; skos:altLabel "사규"@ko , "내규"@ko , "지침"@ko ;
+  skos:scopeNote "조직 안에서 따르는 규칙"@ko .
+dt:sop a skos:Concept ; skos:inScheme dt: ; skos:broader dt:reference ; skos:notation "DT-6.2" ;
+  skos:prefLabel "업무 절차서"@ko , "Standard operating procedure"@en ; skos:altLabel "표준 운영 절차"@ko , "SOP"@ko ;
+  skos:scopeNote "일을 하는 차례를 정한 문서"@ko ; skos:exactMatch wd:Q702761 .
+dt:manual a skos:Concept ; skos:inScheme dt: ; skos:broader dt:reference ; skos:notation "DT-6.3" ;
+  skos:prefLabel "매뉴얼"@ko , "Manual"@en ; skos:altLabel "사용 설명서"@ko , "설명서"@ko , "안내서"@ko ;
+  skos:scopeNote "제품 · 시스템을 쓰는 법"@ko ; skos:exactMatch wd:Q1057179 .
+dt:specification a skos:Concept ; skos:inScheme dt: ; skos:broader dt:reference ; skos:notation "DT-6.4" ;
+  skos:prefLabel "명세서"@ko , "Specification"@en ; skos:altLabel "사양서"@ko , "규격서"@ko , "스펙"@ko ;
+  skos:scopeNote "만들 것 · 갖출 것의 조건을 정한 문서"@ko ; skos:exactMatch wd:Q2101564 .
+dt:technical-doc a skos:Concept ; skos:inScheme dt: ; skos:broader dt:reference ; skos:notation "DT-6.5" ;
+  skos:prefLabel "기술 문서"@ko , "Technical documentation"@en ; skos:altLabel "설계서"@ko ;
+  skos:scopeNote "시스템 · 제품의 구조 · 설계 · 작동을 설명한 문서"@ko ; skos:exactMatch wd:Q1413406 .
+dt:requirements a skos:Concept ; skos:inScheme dt: ; skos:broader dt:reference ; skos:notation "DT-6.6" ;
+  skos:prefLabel "요구사항 정의서"@ko , "Requirements specification"@en ; skos:altLabel "요구사항 명세서"@ko , "SRS"@ko , "요건 정의서"@ko ;
+  skos:scopeNote "만들 시스템 · 제품이 갖춰야 할 요구사항을 정리한 문서"@ko .
+
+# ---- 7. 인사 · 증빙 문서 ----
+dt:records a skos:Concept ; skos:inScheme dt: ; skos:topConceptOf dt: ; skos:notation "DT-7" ;
+  skos:prefLabel "인사 · 증빙 문서"@ko , "Personnel and certificate documents"@en ;
+  skos:scopeNote "사람 · 사실을 증명하거나 신청하는 문서"@ko .
+dt:resume a skos:Concept ; skos:inScheme dt: ; skos:broader dt:records ; skos:notation "DT-7.1" ;
+  skos:prefLabel "이력서"@ko , "Résumé"@en ; skos:altLabel "경력 기술서"@ko , "CV"@ko ;
+  skos:scopeNote "학력 · 경력을 적은 문서"@ko ; skos:exactMatch wd:Q950511 .
+dt:certificate a skos:Concept ; skos:inScheme dt: ; skos:broader dt:records ; skos:notation "DT-7.2" ;
+  skos:prefLabel "증명서"@ko , "Certificate"@en ; skos:altLabel "확인서"@ko , "증서"@ko , "재직증명서"@ko ;
+  skos:scopeNote "어떤 사실을 증명하는 문서"@ko ; skos:closeMatch wd:Q196756 .
+dt:application a skos:Concept ; skos:inScheme dt: ; skos:broader dt:records ; skos:notation "DT-7.3" ;
+  skos:prefLabel "신청서"@ko , "Application"@en ; skos:altLabel "지원서"@ko , "요청서"@ko ;
+  skos:scopeNote "무엇을 해 달라고 내는 문서 (채운 것)"@ko .
+dt:form a skos:Concept ; skos:inScheme dt: ; skos:broader dt:records ; skos:notation "DT-7.4" ;
+  skos:prefLabel "서식"@ko , "Form template"@en ; skos:altLabel "양식"@ko , "템플릿"@ko ;
+  skos:scopeNote "빈칸을 채워 쓰도록 만든 틀 (채우기 전)"@ko .
