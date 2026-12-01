@@ -1,0 +1,265 @@
+# [독도-섬ᴷᴿ] 산업 분야 (판 1, 2026-12-02)
+# 일이 속한 산업으로 나눈 태그 체계입니다. 독도-섬이 새로 지은 이름 · 설명입니다.
+# 참고한 것 (구조 · 범위만 보고, 내용(해설)은 옮기지 않습니다):
+#   통계청 한국표준산업분류(KSIC) — 대/중분류 뼈대
+#   UN ISIC Rev.4 — 대분류(section) 대응 (각 대분류 설명에 ISIC 알파벳을 적음)
+# 외부 개념과는 같은 뜻의 주소만 잇습니다 (Wikidata CC0 매핑은 다음 판에서 넓힘).
+# 구조 규칙: W3C SKOS Reference (2009), ISO 25964 (개념마다 대표 이름 하나 · 상위 개념 하나).
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix ind: <https://github.com/newshure/docdosum/blob/main/vocab/industry.ttl#> .
+
+ind: a skos:ConceptScheme ;
+  skos:prefLabel "산업 분야"@ko , "Industry sectors"@en ;
+  dct:creator "[독도-섬ᴷᴿ]" ;
+  dct:issued "2026-12-02" ;
+  dct:source <https://www.wikidata.org/wiki/Wikidata:Copyright> .
+
+# ---- 1. 농림어업 (ISIC A) ----
+ind:agriculture a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-1" ;
+  skos:prefLabel "농림어업"@ko , "Agriculture, forestry and fishing"@en ; skos:altLabel "1차 산업"@ko ;
+  skos:scopeNote "작물 · 가축 · 임업 · 수산을 기르고 거두는 산업 (ISIC 대분류 A)"@ko .
+ind:farming a skos:Concept ; skos:inScheme ind: ; skos:broader ind:agriculture ; skos:notation "IND-1.1" ;
+  skos:prefLabel "농업"@ko , "Farming"@en ; skos:altLabel "작물재배"@ko ;
+  skos:scopeNote "곡물 · 채소 · 과일 등 작물을 기르는 일"@ko .
+ind:livestock a skos:Concept ; skos:inScheme ind: ; skos:broader ind:agriculture ; skos:notation "IND-1.2" ;
+  skos:prefLabel "축산"@ko , "Livestock"@en ; skos:altLabel "목축"@ko ;
+  skos:scopeNote "가축 · 가금을 기르는 일"@ko .
+ind:fishery a skos:Concept ; skos:inScheme ind: ; skos:broader ind:agriculture ; skos:notation "IND-1.3" ;
+  skos:prefLabel "수산업"@ko , "Fishing"@en ; skos:altLabel "어업"@ko , "양식어업"@ko ;
+  skos:scopeNote "바다 · 민물에서 수산물을 잡거나 기르는 일"@ko .
+
+# ---- 2. 광업 (ISIC B) ----
+ind:mining a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-2" ;
+  skos:prefLabel "광업"@ko , "Mining and quarrying"@en ; skos:altLabel "채굴업"@ko ;
+  skos:scopeNote "땅에서 광물 · 석탄 · 석재를 캐내는 산업 (ISIC 대분류 B)"@ko .
+
+# ---- 3. 제조업 (ISIC C) ----
+ind:manufacturing a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-3" ;
+  skos:prefLabel "제조업"@ko , "Manufacturing"@en ; skos:altLabel "2차 산업"@ko , "생산업"@ko ;
+  skos:scopeNote "원료를 가공해 제품을 만드는 산업 (ISIC 대분류 C)"@ko .
+ind:chemicals a skos:Concept ; skos:inScheme ind: ; skos:broader ind:manufacturing ; skos:notation "IND-3.1" ;
+  skos:prefLabel "화학"@ko , "Chemicals"@en ; skos:altLabel "석유화학"@ko , "정밀화학"@ko ;
+  skos:scopeNote "화학 물질 · 수지 · 비료 · 도료를 만드는 일"@ko .
+ind:electronics a skos:Concept ; skos:inScheme ind: ; skos:broader ind:manufacturing ; skos:notation "IND-3.2" ;
+  skos:prefLabel "전자"@ko , "Electronics"@en ; skos:altLabel "반도체"@ko , "디스플레이"@ko , "전자부품"@ko ;
+  skos:scopeNote "반도체 · 디스플레이 · 전자부품 · 전자제품을 만드는 일"@ko .
+ind:electrical a skos:Concept ; skos:inScheme ind: ; skos:broader ind:manufacturing ; skos:notation "IND-3.3" ;
+  skos:prefLabel "전기장비"@ko , "Electrical equipment"@en ; skos:altLabel "전기기기"@ko ;
+  skos:scopeNote "전동기 · 배전 · 전지 · 조명 등 전기장비를 만드는 일"@ko .
+ind:machinery a skos:Concept ; skos:inScheme ind: ; skos:broader ind:manufacturing ; skos:notation "IND-3.4" ;
+  skos:prefLabel "기계장비"@ko , "Machinery"@en ; skos:altLabel "산업기계"@ko , "장비제조"@ko ;
+  skos:scopeNote "일반 · 산업용 기계와 장비를 만드는 일"@ko .
+ind:automotive a skos:Concept ; skos:inScheme ind: ; skos:broader ind:manufacturing ; skos:notation "IND-3.5" ;
+  skos:prefLabel "자동차"@ko , "Automotive"@en ; skos:altLabel "완성차"@ko , "자동차부품"@ko ;
+  skos:scopeNote "자동차와 부품을 만드는 일"@ko .
+ind:shipbuilding a skos:Concept ; skos:inScheme ind: ; skos:broader ind:manufacturing ; skos:notation "IND-3.6" ;
+  skos:prefLabel "조선"@ko , "Shipbuilding"@en ; skos:altLabel "해양플랜트"@ko ;
+  skos:scopeNote "선박 · 해양 구조물을 만드는 일"@ko .
+ind:steel a skos:Concept ; skos:inScheme ind: ; skos:broader ind:manufacturing ; skos:notation "IND-3.7" ;
+  skos:prefLabel "철강·금속"@ko , "Steel and metals"@en ; skos:altLabel "제철"@ko , "비철금속"@ko ;
+  skos:scopeNote "철강 · 금속을 녹여 가공하는 일"@ko .
+ind:food a skos:Concept ; skos:inScheme ind: ; skos:broader ind:manufacturing ; skos:notation "IND-3.8" ;
+  skos:prefLabel "식품·음료"@ko , "Food and beverage"@en ; skos:altLabel "식품제조"@ko , "가공식품"@ko ;
+  skos:scopeNote "먹거리 · 음료를 가공해 만드는 일"@ko .
+ind:textile a skos:Concept ; skos:inScheme ind: ; skos:broader ind:manufacturing ; skos:notation "IND-3.9" ;
+  skos:prefLabel "섬유·의류"@ko , "Textiles and apparel"@en ; skos:altLabel "패션"@ko , "의복제조"@ko ;
+  skos:scopeNote "실 · 천 · 옷 · 신발을 만드는 일"@ko .
+ind:pharma a skos:Concept ; skos:inScheme ind: ; skos:broader ind:manufacturing ; skos:notation "IND-3.10" ;
+  skos:prefLabel "제약·바이오"@ko , "Pharmaceuticals and biotech"@en ; skos:altLabel "의약품"@ko , "바이오"@ko ;
+  skos:scopeNote "의약품 · 바이오 제품을 만드는 일"@ko .
+
+# ---- 4. 전기·에너지 (ISIC D) ----
+ind:energy a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-4" ;
+  skos:prefLabel "전기·에너지"@ko , "Electricity and energy"@en ; skos:altLabel "에너지산업"@ko ;
+  skos:scopeNote "전기 · 가스 · 열 등 에너지를 만들고 공급하는 산업 (ISIC 대분류 D)"@ko .
+ind:power a skos:Concept ; skos:inScheme ind: ; skos:broader ind:energy ; skos:notation "IND-4.1" ;
+  skos:prefLabel "전력"@ko , "Power generation"@en ; skos:altLabel "발전"@ko ;
+  skos:scopeNote "전기를 만들고 보내는 일"@ko .
+ind:renewable a skos:Concept ; skos:inScheme ind: ; skos:broader ind:energy ; skos:notation "IND-4.2" ;
+  skos:prefLabel "신재생에너지"@ko , "Renewable energy"@en ; skos:altLabel "태양광"@ko , "풍력"@ko ;
+  skos:scopeNote "햇빛 · 바람 · 수소 등 재생 에너지"@ko .
+ind:oilgas a skos:Concept ; skos:inScheme ind: ; skos:broader ind:energy ; skos:notation "IND-4.3" ;
+  skos:prefLabel "석유·가스"@ko , "Oil and gas"@en ; skos:altLabel "정유"@ko , "LNG"@ko ;
+  skos:scopeNote "석유 · 천연가스를 뽑고 정제 · 공급하는 일"@ko .
+
+# ---- 5. 수도·환경 (ISIC E) ----
+ind:environment a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-5" ;
+  skos:prefLabel "수도·환경"@ko , "Water and environment"@en ; skos:altLabel "환경산업"@ko , "폐기물"@ko ;
+  skos:scopeNote "상하수도 · 폐기물 · 재활용 등 환경 산업 (ISIC 대분류 E)"@ko .
+
+# ---- 6. 건설업 (ISIC F) ----
+ind:construction a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-6" ;
+  skos:prefLabel "건설업"@ko , "Construction"@en ; skos:altLabel "건설"@ko ;
+  skos:scopeNote "건물 · 시설을 짓는 산업 (ISIC 대분류 F)"@ko .
+ind:building a skos:Concept ; skos:inScheme ind: ; skos:broader ind:construction ; skos:notation "IND-6.1" ;
+  skos:prefLabel "건축"@ko , "Building construction"@en ; skos:altLabel "주택건설"@ko ;
+  skos:scopeNote "건물을 짓는 일"@ko .
+ind:civil a skos:Concept ; skos:inScheme ind: ; skos:broader ind:construction ; skos:notation "IND-6.2" ;
+  skos:prefLabel "토목"@ko , "Civil engineering"@en ; skos:altLabel "사회간접자본"@ko , "인프라건설"@ko ;
+  skos:scopeNote "도로 · 교량 · 항만 등 기반 시설을 짓는 일"@ko .
+ind:plant a skos:Concept ; skos:inScheme ind: ; skos:broader ind:construction ; skos:notation "IND-6.3" ;
+  skos:prefLabel "플랜트"@ko , "Plant and EPC"@en ; skos:altLabel "EPC"@ko , "설비건설"@ko ;
+  skos:scopeNote "발전 · 화공 등 산업 설비를 설계 · 시공하는 일"@ko .
+
+# ---- 7. 도소매·유통 (ISIC G) ----
+ind:commerce a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-7" ;
+  skos:prefLabel "도소매·유통"@ko , "Wholesale and retail"@en ; skos:altLabel "유통업"@ko , "상업"@ko ;
+  skos:scopeNote "물건을 사고파는 도매 · 소매 · 유통 산업 (ISIC 대분류 G)"@ko .
+ind:retail a skos:Concept ; skos:inScheme ind: ; skos:broader ind:commerce ; skos:notation "IND-7.1" ;
+  skos:prefLabel "소매"@ko , "Retail"@en ; skos:altLabel "리테일"@ko ;
+  skos:scopeNote "소비자에게 직접 파는 일 (백화점 · 마트 · 편의점)"@ko .
+ind:wholesale a skos:Concept ; skos:inScheme ind: ; skos:broader ind:commerce ; skos:notation "IND-7.2" ;
+  skos:prefLabel "도매"@ko , "Wholesale"@en ;
+  skos:scopeNote "사업자에게 대량으로 파는 일"@ko .
+ind:ecommerce a skos:Concept ; skos:inScheme ind: ; skos:broader ind:commerce ; skos:notation "IND-7.3" ;
+  skos:prefLabel "전자상거래"@ko , "E-commerce"@en ; skos:altLabel "이커머스"@ko , "온라인쇼핑"@ko ;
+  skos:scopeNote "온라인으로 물건 · 서비스를 파는 일"@ko .
+
+# ---- 8. 운수·물류 (ISIC H) ----
+ind:transport a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-8" ;
+  skos:prefLabel "운수·물류"@ko , "Transportation and logistics"@en ; skos:altLabel "운송업"@ko ;
+  skos:scopeNote "사람 · 물건을 나르고 보관하는 산업 (ISIC 대분류 H)"@ko .
+ind:logistics a skos:Concept ; skos:inScheme ind: ; skos:broader ind:transport ; skos:notation "IND-8.1" ;
+  skos:prefLabel "물류"@ko , "Logistics"@en ; skos:altLabel "택배"@ko , "창고"@ko ;
+  skos:scopeNote "물건을 보관 · 배송하는 일"@ko .
+ind:aviation a skos:Concept ; skos:inScheme ind: ; skos:broader ind:transport ; skos:notation "IND-8.2" ;
+  skos:prefLabel "항공"@ko , "Aviation"@en ; skos:altLabel "항공운송"@ko ;
+  skos:scopeNote "비행기로 사람 · 화물을 나르는 일"@ko .
+ind:shipping a skos:Concept ; skos:inScheme ind: ; skos:broader ind:transport ; skos:notation "IND-8.3" ;
+  skos:prefLabel "해운"@ko , "Shipping"@en ; skos:altLabel "선박운송"@ko ;
+  skos:scopeNote "배로 화물을 나르는 일"@ko .
+
+# ---- 9. 숙박·음식 (ISIC I) ----
+ind:hospitality a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-9" ;
+  skos:prefLabel "숙박·음식"@ko , "Accommodation and food service"@en ; skos:altLabel "외식업"@ko , "호텔"@ko ;
+  skos:scopeNote "숙박 · 식당 · 급식 등 접객 산업 (ISIC 대분류 I)"@ko .
+
+# ---- 10. 정보통신·IT (ISIC J) ----
+ind:ict a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-10" ;
+  skos:prefLabel "정보통신·IT"@ko , "Information and communication"@en ; skos:altLabel "ICT"@ko , "IT산업"@ko ;
+  skos:scopeNote "정보 · 통신 · 소프트웨어 · 콘텐츠 산업 (ISIC 대분류 J)"@ko .
+ind:software a skos:Concept ; skos:inScheme ind: ; skos:broader ind:ict ; skos:notation "IND-10.1" ;
+  skos:prefLabel "소프트웨어"@ko , "Software"@en ; skos:altLabel "SW"@ko , "패키지SW"@ko ;
+  skos:scopeNote "소프트웨어 제품을 만드는 일"@ko .
+ind:itservice a skos:Concept ; skos:inScheme ind: ; skos:broader ind:ict ; skos:notation "IND-10.2" ;
+  skos:prefLabel "IT서비스"@ko , "IT services"@en ; skos:altLabel "SI"@ko , "시스템통합"@ko , "IT아웃소싱"@ko ;
+  skos:scopeNote "시스템 구축 · 운영 · 유지보수 서비스"@ko .
+ind:telecom a skos:Concept ; skos:inScheme ind: ; skos:broader ind:ict ; skos:notation "IND-10.3" ;
+  skos:prefLabel "통신"@ko , "Telecommunications"@en ; skos:altLabel "이동통신"@ko , "통신사"@ko ;
+  skos:scopeNote "전화 · 인터넷 등 통신망 서비스"@ko .
+ind:platform a skos:Concept ; skos:inScheme ind: ; skos:broader ind:ict ; skos:notation "IND-10.4" ;
+  skos:prefLabel "인터넷·플랫폼"@ko , "Internet and platform"@en ; skos:altLabel "포털"@ko , "플랫폼기업"@ko ;
+  skos:scopeNote "검색 · 중개 · 콘텐츠 등 온라인 플랫폼 서비스"@ko .
+ind:game a skos:Concept ; skos:inScheme ind: ; skos:broader ind:ict ; skos:notation "IND-10.5" ;
+  skos:prefLabel "게임"@ko , "Games"@en ; skos:altLabel "게임개발"@ko ;
+  skos:scopeNote "게임을 만들고 서비스하는 일"@ko .
+ind:media a skos:Concept ; skos:inScheme ind: ; skos:broader ind:ict ; skos:notation "IND-10.6" ;
+  skos:prefLabel "미디어·콘텐츠"@ko , "Media and content"@en ; skos:altLabel "방송"@ko , "영상콘텐츠"@ko ;
+  skos:scopeNote "방송 · 영상 · 출판 등 콘텐츠 산업"@ko .
+ind:dataai a skos:Concept ; skos:inScheme ind: ; skos:broader ind:ict ; skos:notation "IND-10.7" ;
+  skos:prefLabel "데이터·AI"@ko , "Data and AI"@en ; skos:altLabel "인공지능"@ko , "빅데이터"@ko ;
+  skos:scopeNote "데이터 · 인공지능을 다루는 산업"@ko .
+
+# ---- 11. 금융·보험 (ISIC K) ----
+ind:finance a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-11" ;
+  skos:prefLabel "금융·보험"@ko , "Financial and insurance"@en ; skos:altLabel "금융업"@ko ;
+  skos:scopeNote "돈을 맡기 · 빌려주 · 위험을 다루는 산업 (ISIC 대분류 K)"@ko .
+ind:bank a skos:Concept ; skos:inScheme ind: ; skos:broader ind:finance ; skos:notation "IND-11.1" ;
+  skos:prefLabel "은행"@ko , "Banking"@en ; skos:altLabel "은행업"@ko , "예금"@ko ;
+  skos:scopeNote "예금 · 대출 · 송금 등 은행 업무"@ko .
+ind:securities a skos:Concept ; skos:inScheme ind: ; skos:broader ind:finance ; skos:notation "IND-11.2" ;
+  skos:prefLabel "증권"@ko , "Securities"@en ; skos:altLabel "투자증권"@ko , "주식"@ko ;
+  skos:scopeNote "주식 · 채권 등 증권의 매매 · 중개"@ko .
+ind:insurance a skos:Concept ; skos:inScheme ind: ; skos:broader ind:finance ; skos:notation "IND-11.3" ;
+  skos:prefLabel "보험"@ko , "Insurance"@en ; skos:altLabel "생명보험"@ko , "손해보험"@ko ;
+  skos:scopeNote "위험에 대비해 보장을 파는 일"@ko .
+ind:assetmgmt a skos:Concept ; skos:inScheme ind: ; skos:broader ind:finance ; skos:notation "IND-11.4" ;
+  skos:prefLabel "자산운용"@ko , "Asset management"@en ; skos:altLabel "펀드"@ko , "운용사"@ko ;
+  skos:scopeNote "남의 돈을 모아 투자 · 운용하는 일"@ko .
+ind:fintech a skos:Concept ; skos:inScheme ind: ; skos:broader ind:finance ; skos:notation "IND-11.5" ;
+  skos:prefLabel "핀테크"@ko , "Fintech"@en ; skos:altLabel "전자금융"@ko , "간편결제"@ko ;
+  skos:scopeNote "IT 를 쓴 새로운 금융 서비스"@ko .
+
+# ---- 12. 부동산 (ISIC L) ----
+ind:realestate a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-12" ;
+  skos:prefLabel "부동산"@ko , "Real estate"@en ; skos:altLabel "부동산업"@ko ;
+  skos:scopeNote "건물 · 토지의 매매 · 임대 · 관리 산업 (ISIC 대분류 L)"@ko .
+
+# ---- 13. 전문·과학·기술 서비스 (ISIC M) ----
+ind:professional a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-13" ;
+  skos:prefLabel "전문서비스"@ko , "Professional services"@en ; skos:altLabel "전문·과학·기술"@ko ;
+  skos:scopeNote "법률 · 회계 · 컨설팅 · 연구 등 전문 서비스 (ISIC 대분류 M)"@ko .
+ind:legal a skos:Concept ; skos:inScheme ind: ; skos:broader ind:professional ; skos:notation "IND-13.1" ;
+  skos:prefLabel "법률"@ko , "Legal services"@en ; skos:altLabel "법무"@ko , "로펌"@ko ;
+  skos:scopeNote "법률 자문 · 소송 대리 서비스"@ko .
+ind:accounting a skos:Concept ; skos:inScheme ind: ; skos:broader ind:professional ; skos:notation "IND-13.2" ;
+  skos:prefLabel "회계·세무"@ko , "Accounting and tax"@en ; skos:altLabel "세무"@ko , "감사"@ko ;
+  skos:scopeNote "회계 · 세무 · 감사 서비스"@ko .
+ind:consulting a skos:Concept ; skos:inScheme ind: ; skos:broader ind:professional ; skos:notation "IND-13.3" ;
+  skos:prefLabel "컨설팅"@ko , "Consulting"@en ; skos:altLabel "경영컨설팅"@ko ;
+  skos:scopeNote "경영 · 전략 · 기술 자문 서비스"@ko .
+ind:rnd a skos:Concept ; skos:inScheme ind: ; skos:broader ind:professional ; skos:notation "IND-13.4" ;
+  skos:prefLabel "연구개발"@ko , "Research and development"@en ; skos:altLabel "R&D"@ko , "연구소"@ko ;
+  skos:scopeNote "새 기술 · 제품을 연구 · 개발하는 일"@ko .
+ind:advertising a skos:Concept ; skos:inScheme ind: ; skos:broader ind:professional ; skos:notation "IND-13.5" ;
+  skos:prefLabel "광고·디자인"@ko , "Advertising and design"@en ; skos:altLabel "마케팅대행"@ko , "디자인"@ko ;
+  skos:scopeNote "광고 · 홍보 · 디자인 서비스"@ko .
+
+# ---- 14. 사업지원 서비스 (ISIC N) ----
+ind:support a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-14" ;
+  skos:prefLabel "사업지원서비스"@ko , "Administrative and support services"@en ; skos:altLabel "아웃소싱"@ko ;
+  skos:scopeNote "인력 · 경비 · 시설관리 등 사업 지원 서비스 (ISIC 대분류 N)"@ko .
+
+# ---- 15. 공공행정·국방 (ISIC O) ----
+ind:public a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-15" ;
+  skos:prefLabel "공공행정"@ko , "Public administration"@en ; skos:altLabel "행정"@ko , "국방"@ko , "공공"@ko ;
+  skos:scopeNote "정부 · 공공기관의 행정 · 국방 (ISIC 대분류 O)"@ko .
+ind:government a skos:Concept ; skos:inScheme ind: ; skos:broader ind:public ; skos:notation "IND-15.1" ;
+  skos:prefLabel "중앙행정"@ko , "Central government"@en ; skos:altLabel "정부부처"@ko ;
+  skos:scopeNote "중앙 정부 부처의 행정"@ko .
+ind:localgov a skos:Concept ; skos:inScheme ind: ; skos:broader ind:public ; skos:notation "IND-15.2" ;
+  skos:prefLabel "지방자치"@ko , "Local government"@en ; skos:altLabel "지자체"@ko ;
+  skos:scopeNote "시 · 도 · 군 등 지방 자치 행정"@ko .
+ind:publicinst a skos:Concept ; skos:inScheme ind: ; skos:broader ind:public ; skos:notation "IND-15.3" ;
+  skos:prefLabel "공공기관"@ko , "Public institutions"@en ; skos:altLabel "공기업"@ko , "준정부기관"@ko ;
+  skos:scopeNote "공기업 · 준정부기관 등"@ko .
+
+# ---- 16. 교육 (ISIC P) ----
+ind:education a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-16" ;
+  skos:prefLabel "교육"@ko , "Education"@en ; skos:altLabel "교육업"@ko ;
+  skos:scopeNote "가르치고 배우는 일을 다루는 산업 (ISIC 대분류 P)"@ko .
+ind:school a skos:Concept ; skos:inScheme ind: ; skos:broader ind:education ; skos:notation "IND-16.1" ;
+  skos:prefLabel "학교교육"@ko , "School education"@en ; skos:altLabel "초중등교육"@ko ;
+  skos:scopeNote "초 · 중 · 고 학교 교육"@ko .
+ind:highered a skos:Concept ; skos:inScheme ind: ; skos:broader ind:education ; skos:notation "IND-16.2" ;
+  skos:prefLabel "고등교육"@ko , "Higher education"@en ; skos:altLabel "대학"@ko ;
+  skos:scopeNote "대학 · 대학원 교육"@ko .
+ind:training a skos:Concept ; skos:inScheme ind: ; skos:broader ind:education ; skos:notation "IND-16.3" ;
+  skos:prefLabel "평생·직업교육"@ko , "Lifelong and vocational education"@en ; skos:altLabel "직업훈련"@ko , "학원"@ko ;
+  skos:scopeNote "성인 · 직업 · 평생 교육"@ko .
+
+# ---- 17. 보건·복지 (ISIC Q) ----
+ind:health a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-17" ;
+  skos:prefLabel "보건·복지"@ko , "Health and social work"@en ; skos:altLabel "의료"@ko , "복지"@ko ;
+  skos:scopeNote "병원 · 보건 · 사회복지 산업 (ISIC 대분류 Q)"@ko .
+ind:hospital a skos:Concept ; skos:inScheme ind: ; skos:broader ind:health ; skos:notation "IND-17.1" ;
+  skos:prefLabel "병원·의료"@ko , "Hospitals and healthcare"@en ; skos:altLabel "진료"@ko , "의료기관"@ko ;
+  skos:scopeNote "병원 · 의원의 진료 서비스"@ko .
+ind:meddevice a skos:Concept ; skos:inScheme ind: ; skos:broader ind:health ; skos:notation "IND-17.2" ;
+  skos:prefLabel "의료기기"@ko , "Medical devices"@en ; skos:altLabel "의료장비"@ko ;
+  skos:scopeNote "진단 · 치료에 쓰는 기기를 만드는 일"@ko .
+ind:welfare a skos:Concept ; skos:inScheme ind: ; skos:broader ind:health ; skos:notation "IND-17.3" ;
+  skos:prefLabel "사회복지"@ko , "Social welfare"@en ; skos:altLabel "돌봄"@ko ;
+  skos:scopeNote "노인 · 아동 · 장애인 돌봄 등 복지 서비스"@ko .
+
+# ---- 18. 예술·스포츠·여가 (ISIC R) ----
+ind:arts a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-18" ;
+  skos:prefLabel "예술·스포츠·여가"@ko , "Arts, sports and recreation"@en ; skos:altLabel "문화예술"@ko , "엔터테인먼트"@ko ;
+  skos:scopeNote "공연 · 전시 · 스포츠 · 관광 등 여가 산업 (ISIC 대분류 R)"@ko .
+
+# ---- 19. 기타 서비스 (ISIC S) ----
+ind:otherservice a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:notation "IND-19" ;
+  skos:prefLabel "기타 서비스"@ko , "Other services"@en ; skos:altLabel "개인서비스"@ko ;
+  skos:scopeNote "수리 · 미용 · 단체 등 그 밖의 서비스 (ISIC 대분류 S)"@ko .
