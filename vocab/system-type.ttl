@@ -1,0 +1,159 @@
+# [독도-섬ᴷᴿ] IT 시스템·솔루션 종류 (판 1, 2026-12-02)
+# 업무에 쓰는 정보 시스템 · 솔루션의 종류로 나눈 태그 체계입니다. 독도-섬이 새로 지은 이름 · 설명입니다.
+# 외부 개념과는 같은 뜻의 주소만 잇습니다 (Wikidata CC0 매핑은 다음 판에서 넓힘).
+# 구조 규칙: W3C SKOS Reference (2009), ISO 25964 (개념마다 대표 이름 하나 · 상위 개념 하나).
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix sys: <https://github.com/newshure/docdosum/blob/main/vocab/system-type.ttl#> .
+
+sys: a skos:ConceptScheme ;
+  skos:prefLabel "IT 시스템·솔루션 종류"@ko , "IT system and solution types"@en ;
+  dct:creator "[독도-섬ᴷᴿ]" ;
+  dct:issued "2026-12-02" ;
+  dct:source <https://www.wikidata.org/wiki/Wikidata:Copyright> .
+
+# ---- 1. 경영관리 시스템 ----
+sys:enterprise a skos:Concept ; skos:inScheme sys: ; skos:topConceptOf sys: ; skos:notation "SYS-1" ;
+  skos:prefLabel "경영관리 시스템"@ko , "Enterprise management systems"@en ; skos:altLabel "기간계 시스템"@ko ;
+  skos:scopeNote "회사 전반의 자원 · 업무를 다루는 시스템"@ko .
+sys:erp a skos:Concept ; skos:inScheme sys: ; skos:broader sys:enterprise ; skos:notation "SYS-1.1" ;
+  skos:prefLabel "전사자원관리(ERP)"@ko , "Enterprise resource planning"@en ; skos:altLabel "ERP"@ko ;
+  skos:scopeNote "재무 · 생산 · 구매 등 자원을 통합 관리하는 시스템"@ko .
+sys:accounting-sys a skos:Concept ; skos:inScheme sys: ; skos:broader sys:enterprise ; skos:notation "SYS-1.2" ;
+  skos:prefLabel "회계 시스템"@ko , "Accounting system"@en ; skos:altLabel "재무회계 시스템"@ko ;
+  skos:scopeNote "전표 · 결산 등 회계를 처리하는 시스템"@ko .
+sys:hrm a skos:Concept ; skos:inScheme sys: ; skos:broader sys:enterprise ; skos:notation "SYS-1.3" ;
+  skos:prefLabel "인사관리 시스템(HRM)"@ko , "Human resource management"@en ; skos:altLabel "HRM"@ko , "HR 시스템"@ko , "급여 시스템"@ko ;
+  skos:scopeNote "채용 · 인사 · 급여 · 근태를 다루는 시스템"@ko .
+sys:approval a skos:Concept ; skos:inScheme sys: ; skos:broader sys:enterprise ; skos:notation "SYS-1.4" ;
+  skos:prefLabel "전자결재"@ko , "Electronic approval"@en ; skos:altLabel "결재 시스템"@ko ;
+  skos:scopeNote "기안 · 결재를 전자로 처리하는 시스템"@ko .
+sys:groupware a skos:Concept ; skos:inScheme sys: ; skos:broader sys:enterprise ; skos:notation "SYS-1.5" ;
+  skos:prefLabel "그룹웨어"@ko , "Groupware"@en ; skos:altLabel "업무포털"@ko ;
+  skos:scopeNote "결재 · 게시 · 일정 등 사내 업무를 모은 시스템"@ko .
+
+# ---- 2. 고객·영업 시스템 ----
+sys:customer a skos:Concept ; skos:inScheme sys: ; skos:topConceptOf sys: ; skos:notation "SYS-2" ;
+  skos:prefLabel "고객·영업 시스템"@ko , "Customer and sales systems"@en ;
+  skos:scopeNote "고객 · 영업 · 마케팅을 다루는 시스템"@ko .
+sys:crm a skos:Concept ; skos:inScheme sys: ; skos:broader sys:customer ; skos:notation "SYS-2.1" ;
+  skos:prefLabel "고객관계관리(CRM)"@ko , "Customer relationship management"@en ; skos:altLabel "CRM"@ko ;
+  skos:scopeNote "고객 정보 · 영업 기회를 관리하는 시스템"@ko .
+sys:marketing-sys a skos:Concept ; skos:inScheme sys: ; skos:broader sys:customer ; skos:notation "SYS-2.2" ;
+  skos:prefLabel "마케팅 자동화"@ko , "Marketing automation"@en ; skos:altLabel "MA"@ko ;
+  skos:scopeNote "캠페인 · 메일 · 리드를 자동화하는 시스템"@ko .
+sys:contactcenter a skos:Concept ; skos:inScheme sys: ; skos:broader sys:customer ; skos:notation "SYS-2.3" ;
+  skos:prefLabel "컨택센터"@ko , "Contact center"@en ; skos:altLabel "콜센터 시스템"@ko , "CTI"@ko ;
+  skos:scopeNote "전화 · 채팅 등 고객 응대를 다루는 시스템"@ko .
+
+# ---- 3. 공급망·생산 시스템 ----
+sys:supplychain a skos:Concept ; skos:inScheme sys: ; skos:topConceptOf sys: ; skos:notation "SYS-3" ;
+  skos:prefLabel "공급망·생산 시스템"@ko , "Supply chain and manufacturing systems"@en ;
+  skos:scopeNote "구매 · 생산 · 물류를 다루는 시스템"@ko .
+sys:scm a skos:Concept ; skos:inScheme sys: ; skos:broader sys:supplychain ; skos:notation "SYS-3.1" ;
+  skos:prefLabel "공급망관리(SCM)"@ko , "Supply chain management"@en ; skos:altLabel "SCM"@ko ;
+  skos:scopeNote "자재 · 재고 · 유통을 계획 · 관리하는 시스템"@ko .
+sys:mes a skos:Concept ; skos:inScheme sys: ; skos:broader sys:supplychain ; skos:notation "SYS-3.2" ;
+  skos:prefLabel "생산관리(MES)"@ko , "Manufacturing execution system"@en ; skos:altLabel "MES"@ko ;
+  skos:scopeNote "공장 생산 공정을 실시간 관리하는 시스템"@ko .
+sys:wms a skos:Concept ; skos:inScheme sys: ; skos:broader sys:supplychain ; skos:notation "SYS-3.3" ;
+  skos:prefLabel "창고관리(WMS)"@ko , "Warehouse management system"@en ; skos:altLabel "WMS"@ko ;
+  skos:scopeNote "창고 입출고 · 재고를 관리하는 시스템"@ko .
+sys:plm a skos:Concept ; skos:inScheme sys: ; skos:broader sys:supplychain ; skos:notation "SYS-3.4" ;
+  skos:prefLabel "제품수명주기관리(PLM)"@ko , "Product lifecycle management"@en ; skos:altLabel "PLM"@ko ;
+  skos:scopeNote "제품 설계 · 변경 · 이력을 관리하는 시스템"@ko .
+
+# ---- 4. 정보·콘텐츠 관리 ----
+sys:content a skos:Concept ; skos:inScheme sys: ; skos:topConceptOf sys: ; skos:notation "SYS-4" ;
+  skos:prefLabel "정보·콘텐츠 관리"@ko , "Information and content management"@en ;
+  skos:scopeNote "문서 · 지식 · 웹 콘텐츠를 다루는 시스템"@ko .
+sys:ecm a skos:Concept ; skos:inScheme sys: ; skos:broader sys:content ; skos:notation "SYS-4.1" ;
+  skos:prefLabel "문서관리(ECM)"@ko , "Enterprise content management"@en ; skos:altLabel "ECM"@ko , "EDMS"@ko ;
+  skos:scopeNote "문서를 모아 보관 · 검색 · 버전 관리하는 시스템"@ko .
+sys:kms a skos:Concept ; skos:inScheme sys: ; skos:broader sys:content ; skos:notation "SYS-4.2" ;
+  skos:prefLabel "지식관리(KMS)"@ko , "Knowledge management system"@en ; skos:altLabel "KMS"@ko ;
+  skos:scopeNote "사내 지식을 모으고 나누는 시스템"@ko .
+sys:cms a skos:Concept ; skos:inScheme sys: ; skos:broader sys:content ; skos:notation "SYS-4.3" ;
+  skos:prefLabel "콘텐츠관리(CMS)"@ko , "Content management system"@en ; skos:altLabel "CMS"@ko , "홈페이지 관리"@ko ;
+  skos:scopeNote "웹사이트 콘텐츠를 만들고 고치는 시스템"@ko .
+sys:portal a skos:Concept ; skos:inScheme sys: ; skos:broader sys:content ; skos:notation "SYS-4.4" ;
+  skos:prefLabel "포털 시스템"@ko , "Portal system"@en ; skos:altLabel "기업 포털"@ko , "EP"@ko ;
+  skos:scopeNote "여러 시스템 · 정보를 한 화면에 모으는 시스템"@ko .
+
+# ---- 5. 데이터·분석 ----
+sys:data a skos:Concept ; skos:inScheme sys: ; skos:topConceptOf sys: ; skos:notation "SYS-5" ;
+  skos:prefLabel "데이터·분석 시스템"@ko , "Data and analytics systems"@en ;
+  skos:scopeNote "데이터를 저장 · 처리 · 분석하는 시스템"@ko .
+sys:dbms a skos:Concept ; skos:inScheme sys: ; skos:broader sys:data ; skos:notation "SYS-5.1" ;
+  skos:prefLabel "데이터베이스(DBMS)"@ko , "Database management system"@en ; skos:altLabel "DBMS"@ko , "DB"@ko ;
+  skos:scopeNote "데이터를 저장하고 조회하는 시스템"@ko .
+sys:dw a skos:Concept ; skos:inScheme sys: ; skos:broader sys:data ; skos:notation "SYS-5.2" ;
+  skos:prefLabel "데이터웨어하우스"@ko , "Data warehouse"@en ; skos:altLabel "DW"@ko , "데이터레이크"@ko ;
+  skos:scopeNote "분석용으로 데이터를 모아 둔 저장소"@ko .
+sys:bi a skos:Concept ; skos:inScheme sys: ; skos:broader sys:data ; skos:notation "SYS-5.3" ;
+  skos:prefLabel "비즈니스 인텔리전스(BI)"@ko , "Business intelligence"@en ; skos:altLabel "BI"@ko , "분석 도구"@ko , "대시보드"@ko ;
+  skos:scopeNote "데이터를 표 · 그래프로 분석 · 보고하는 시스템"@ko .
+sys:etl a skos:Concept ; skos:inScheme sys: ; skos:broader sys:data ; skos:notation "SYS-5.4" ;
+  skos:prefLabel "데이터 통합(ETL)"@ko , "Data integration (ETL)"@en ; skos:altLabel "ETL"@ko , "데이터 파이프라인"@ko ;
+  skos:scopeNote "여러 원천의 데이터를 모으고 변환하는 시스템"@ko .
+sys:aiplatform a skos:Concept ; skos:inScheme sys: ; skos:broader sys:data ; skos:notation "SYS-5.5" ;
+  skos:prefLabel "AI 플랫폼"@ko , "AI platform"@en ; skos:altLabel "머신러닝 플랫폼"@ko , "MLOps"@ko ;
+  skos:scopeNote "인공지능 모델을 학습 · 서비스하는 시스템"@ko .
+
+# ---- 6. 협업·커뮤니케이션 ----
+sys:collab a skos:Concept ; skos:inScheme sys: ; skos:topConceptOf sys: ; skos:notation "SYS-6" ;
+  skos:prefLabel "협업·커뮤니케이션"@ko , "Collaboration and communication"@en ;
+  skos:scopeNote "함께 일하고 소통하는 시스템"@ko .
+sys:messenger a skos:Concept ; skos:inScheme sys: ; skos:broader sys:collab ; skos:notation "SYS-6.1" ;
+  skos:prefLabel "협업 도구"@ko , "Collaboration tool"@en ; skos:altLabel "업무 메신저"@ko , "협업 메신저"@ko ;
+  skos:scopeNote "대화 · 파일 · 할 일을 나누는 협업 도구"@ko .
+sys:meeting a skos:Concept ; skos:inScheme sys: ; skos:broader sys:collab ; skos:notation "SYS-6.2" ;
+  skos:prefLabel "화상회의"@ko , "Video conferencing"@en ; skos:altLabel "영상회의"@ko ;
+  skos:scopeNote "화면 · 영상으로 회의하는 시스템"@ko .
+sys:mail a skos:Concept ; skos:inScheme sys: ; skos:broader sys:collab ; skos:notation "SYS-6.3" ;
+  skos:prefLabel "메일 시스템"@ko , "Email system"@en ; skos:altLabel "그룹메일"@ko ;
+  skos:scopeNote "전자우편을 주고받는 시스템"@ko .
+
+# ---- 7. IT 인프라·운영 ----
+sys:infra a skos:Concept ; skos:inScheme sys: ; skos:topConceptOf sys: ; skos:notation "SYS-7" ;
+  skos:prefLabel "IT 인프라·운영"@ko , "IT infrastructure and operations"@en ; skos:altLabel "인프라"@ko ;
+  skos:scopeNote "서버 · 클라우드 · 운영 도구 등 기반 시스템"@ko .
+sys:cloud a skos:Concept ; skos:inScheme sys: ; skos:broader sys:infra ; skos:notation "SYS-7.1" ;
+  skos:prefLabel "클라우드"@ko , "Cloud"@en ; skos:altLabel "IaaS"@ko , "PaaS"@ko , "SaaS"@ko ;
+  skos:scopeNote "인터넷으로 빌려 쓰는 컴퓨팅 자원"@ko .
+sys:virtualization a skos:Concept ; skos:inScheme sys: ; skos:broader sys:infra ; skos:notation "SYS-7.2" ;
+  skos:prefLabel "가상화·컨테이너"@ko , "Virtualization and containers"@en ; skos:altLabel "가상머신"@ko , "쿠버네티스"@ko ;
+  skos:scopeNote "서버를 가상으로 나누거나 컨테이너로 돌리는 기술"@ko .
+sys:monitoring a skos:Concept ; skos:inScheme sys: ; skos:broader sys:infra ; skos:notation "SYS-7.3" ;
+  skos:prefLabel "모니터링"@ko , "Monitoring"@en ; skos:altLabel "APM"@ko , "관제"@ko ;
+  skos:scopeNote "시스템 상태 · 성능을 지켜보는 시스템"@ko .
+sys:itsm a skos:Concept ; skos:inScheme sys: ; skos:broader sys:infra ; skos:notation "SYS-7.4" ;
+  skos:prefLabel "IT 서비스관리(ITSM)"@ko , "IT service management"@en ; skos:altLabel "ITSM"@ko , "헬프데스크"@ko ;
+  skos:scopeNote "장애 · 요청 · 변경 등 IT 운영을 다루는 시스템"@ko .
+sys:backup a skos:Concept ; skos:inScheme sys: ; skos:broader sys:infra ; skos:notation "SYS-7.5" ;
+  skos:prefLabel "백업·복구"@ko , "Backup and recovery"@en ; skos:altLabel "재해복구"@ko , "DR"@ko ;
+  skos:scopeNote "데이터를 지키고 되살리는 시스템"@ko .
+sys:devops a skos:Concept ; skos:inScheme sys: ; skos:broader sys:infra ; skos:notation "SYS-7.6" ;
+  skos:prefLabel "개발·배포(DevOps)"@ko , "DevOps and CI/CD"@en ; skos:altLabel "CI/CD"@ko , "형상관리"@ko ;
+  skos:scopeNote "코드 빌드 · 배포 · 형상 관리를 자동화하는 도구"@ko .
+
+# ---- 8. 보안 ----
+sys:security a skos:Concept ; skos:inScheme sys: ; skos:topConceptOf sys: ; skos:notation "SYS-8" ;
+  skos:prefLabel "보안 솔루션"@ko , "Security solutions"@en ; skos:altLabel "정보보안 시스템"@ko ;
+  skos:scopeNote "정보 · 시스템을 지키는 보안 솔루션"@ko .
+sys:iam a skos:Concept ; skos:inScheme sys: ; skos:broader sys:security ; skos:notation "SYS-8.1" ;
+  skos:prefLabel "인증·접근관리(IAM)"@ko , "Identity and access management"@en ; skos:altLabel "IAM"@ko , "통합인증"@ko , "SSO"@ko ;
+  skos:scopeNote "사용자 · 권한을 확인하고 관리하는 시스템"@ko .
+sys:netsec a skos:Concept ; skos:inScheme sys: ; skos:broader sys:security ; skos:notation "SYS-8.2" ;
+  skos:prefLabel "네트워크 보안"@ko , "Network security"@en ; skos:altLabel "방화벽"@ko , "IPS"@ko , "VPN"@ko ;
+  skos:scopeNote "방화벽 · 침입 차단 등 네트워크를 지키는 시스템"@ko .
+sys:endpoint a skos:Concept ; skos:inScheme sys: ; skos:broader sys:security ; skos:notation "SYS-8.3" ;
+  skos:prefLabel "단말 보안"@ko , "Endpoint security"@en ; skos:altLabel "백신"@ko , "EDR"@ko ;
+  skos:scopeNote "PC · 서버 등 단말을 지키는 시스템"@ko .
+sys:dataprotect a skos:Concept ; skos:inScheme sys: ; skos:broader sys:security ; skos:notation "SYS-8.4" ;
+  skos:prefLabel "데이터 보호"@ko , "Data protection"@en ; skos:altLabel "암호화"@ko , "DLP"@ko , "DRM"@ko ;
+  skos:scopeNote "데이터 유출을 막고 암호화하는 시스템"@ko .
+sys:siem a skos:Concept ; skos:inScheme sys: ; skos:broader sys:security ; skos:notation "SYS-8.5" ;
+  skos:prefLabel "보안관제(SIEM)"@ko , "Security monitoring (SIEM)"@en ; skos:altLabel "SIEM"@ko , "SOC"@ko ;
+  skos:scopeNote "보안 로그를 모아 위협을 탐지하는 시스템"@ko .
