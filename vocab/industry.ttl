@@ -141,7 +141,7 @@ ind:ict a skos:Concept ; skos:inScheme ind: ; skos:topConceptOf ind: ; skos:nota
   skos:prefLabel "정보통신·IT"@ko , "Information and communication"@en ; skos:altLabel "ICT"@ko , "IT산업"@ko ;
   skos:scopeNote "정보 · 통신 · 소프트웨어 · 콘텐츠 산업 (ISIC 대분류 J)"@ko .
 ind:software a skos:Concept ; skos:inScheme ind: ; skos:broader ind:ict ; skos:notation "IND-10.1" ;
-  skos:prefLabel "소프트웨어"@ko , "Software"@en ; skos:altLabel "SW"@ko , "패키지SW"@ko ;
+  skos:prefLabel "소프트웨어"@ko , "Software industry"@en ; skos:altLabel "SW"@ko , "패키지SW"@ko ;
   skos:scopeNote "소프트웨어 제품을 만드는 일"@ko .
 ind:itservice a skos:Concept ; skos:inScheme ind: ; skos:broader ind:ict ; skos:notation "IND-10.2" ;
   skos:prefLabel "IT서비스"@ko , "IT services"@en ; skos:altLabel "SI"@ko , "시스템통합"@ko , "IT아웃소싱"@ko ;
