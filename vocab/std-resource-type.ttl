@@ -1,0 +1,51 @@
+# [독도-섬ᴷᴿ] 자료 형태 — DCMI Type Vocabulary 기반 (판 1, 2026-12-02)
+# 출처: DCMI Type Vocabulary (https://www.dublincore.org/) — CC BY 4.0. 정의문은 옮기지 않고 우리 말로 적었으며,
+# 각 개념을 같은 뜻의 DCMI 주소(http://purl.org/dc/dcmitype/…)에 skos:exactMatch 로 이었습니다 (출처 표시).
+# 이 파일은 scripts/genvocab 으로 만듭니다. 손으로 고치지 마세요.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix rt: <https://github.com/newshure/docdosum/blob/main/vocab/std-resource-type.ttl#> .
+
+rt: a skos:ConceptScheme ;
+  skos:prefLabel "자료 형태"@ko , "Resource types"@en ;
+  dct:creator "[독도-섬ᴷᴿ]" ;
+  dct:issued "2026-12-02" ;
+  dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dct:source <https://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/> .
+
+rt:text a skos:Concept ; skos:inScheme rt: ; skos:topConceptOf rt: ; skos:notation "DCMIType:Text" ;
+  skos:prefLabel "글"@ko , "Text"@en ;
+  skos:scopeNote "읽을 수 있는 글로 된 자료 (문서 · 기사 · 책)"@ko ; skos:exactMatch <http://purl.org/dc/dcmitype/Text> .
+rt:image a skos:Concept ; skos:inScheme rt: ; skos:topConceptOf rt: ; skos:notation "DCMIType:Image" ;
+  skos:prefLabel "이미지 자료"@ko , "Image"@en ;
+  skos:scopeNote "눈으로 보는 그림 · 사진 자료 (정지 · 동영상 포함)"@ko ; skos:exactMatch <http://purl.org/dc/dcmitype/Image> .
+rt:still-image a skos:Concept ; skos:inScheme rt: ; skos:topConceptOf rt: ; skos:notation "DCMIType:StillImage" ;
+  skos:prefLabel "정지 이미지"@ko , "Still image"@en ;
+  skos:scopeNote "움직이지 않는 그림 · 사진"@ko ; skos:exactMatch <http://purl.org/dc/dcmitype/StillImage> .
+rt:moving-image a skos:Concept ; skos:inScheme rt: ; skos:topConceptOf rt: ; skos:notation "DCMIType:MovingImage" ;
+  skos:prefLabel "동영상 자료"@ko , "Moving image"@en ;
+  skos:scopeNote "움직이는 영상 자료"@ko ; skos:exactMatch <http://purl.org/dc/dcmitype/MovingImage> .
+rt:sound a skos:Concept ; skos:inScheme rt: ; skos:topConceptOf rt: ; skos:notation "DCMIType:Sound" ;
+  skos:prefLabel "소리 자료"@ko , "Sound"@en ;
+  skos:scopeNote "들을 수 있는 소리 자료"@ko ; skos:exactMatch <http://purl.org/dc/dcmitype/Sound> .
+rt:dataset a skos:Concept ; skos:inScheme rt: ; skos:topConceptOf rt: ; skos:notation "DCMIType:Dataset" ;
+  skos:prefLabel "데이터셋"@ko , "Dataset"@en ;
+  skos:scopeNote "표 · 수치 등 구조화된 데이터 묶음"@ko ; skos:exactMatch <http://purl.org/dc/dcmitype/Dataset> .
+rt:software a skos:Concept ; skos:inScheme rt: ; skos:topConceptOf rt: ; skos:notation "DCMIType:Software" ;
+  skos:prefLabel "소프트웨어 자료"@ko , "Software"@en ;
+  skos:scopeNote "실행 · 소스 코드 등 소프트웨어"@ko ; skos:exactMatch <http://purl.org/dc/dcmitype/Software> .
+rt:interactive a skos:Concept ; skos:inScheme rt: ; skos:topConceptOf rt: ; skos:notation "DCMIType:InteractiveResource" ;
+  skos:prefLabel "대화형 자료"@ko , "Interactive resource"@en ;
+  skos:scopeNote "사용자가 상호작용하는 자료 (서식 · 시뮬레이션)"@ko ; skos:exactMatch <http://purl.org/dc/dcmitype/InteractiveResource> .
+rt:collection a skos:Concept ; skos:inScheme rt: ; skos:topConceptOf rt: ; skos:notation "DCMIType:Collection" ;
+  skos:prefLabel "모음"@ko , "Collection"@en ;
+  skos:scopeNote "여러 자료를 묶은 모음"@ko ; skos:exactMatch <http://purl.org/dc/dcmitype/Collection> .
+rt:service a skos:Concept ; skos:inScheme rt: ; skos:topConceptOf rt: ; skos:notation "DCMIType:Service" ;
+  skos:prefLabel "서비스"@ko , "Service"@en ;
+  skos:scopeNote "기능을 제공하는 서비스"@ko ; skos:exactMatch <http://purl.org/dc/dcmitype/Service> .
+rt:event a skos:Concept ; skos:inScheme rt: ; skos:topConceptOf rt: ; skos:notation "DCMIType:Event" ;
+  skos:prefLabel "행사"@ko , "Event"@en ;
+  skos:scopeNote "때 · 장소로 일어나는 사건 · 행사"@ko ; skos:exactMatch <http://purl.org/dc/dcmitype/Event> .
+rt:physical a skos:Concept ; skos:inScheme rt: ; skos:topConceptOf rt: ; skos:notation "DCMIType:PhysicalObject" ;
+  skos:prefLabel "실물"@ko , "Physical object"@en ;
+  skos:scopeNote "손에 잡히는 실물 · 표본"@ko ; skos:exactMatch <http://purl.org/dc/dcmitype/PhysicalObject> .
