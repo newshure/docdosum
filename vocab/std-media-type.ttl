@@ -1,0 +1,167 @@
+# [독도-섬ᴷᴿ] 파일 형식(미디어 유형) — IANA media types 기반 (판 1, 2026-12-02)
+# IANA 미디어 유형 등록부는 공용입니다 (2021 IANA·IETF 공동성명: 프로토콜 레지스트리를 공용으로 둠).
+# 상위 9 갈래 + 문서 보관에 자주 쓰는 하위. notation 은 MIME 타입 문자열입니다.
+# 이 파일은 scripts/genvocab 으로 만듭니다. 손으로 고치지 마세요.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix mt: <https://github.com/newshure/docdosum/blob/main/vocab/std-media-type.ttl#> .
+
+mt: a skos:ConceptScheme ;
+  skos:prefLabel "파일 형식(미디어 유형)"@ko , "Media types"@en ;
+  dct:creator "[독도-섬ᴷᴿ]" ;
+  dct:issued "2026-12-02" ;
+  dct:source <https://www.iana.org/assignments/media-types/> .
+
+mt:text a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ; skos:notation "text" ;
+  skos:prefLabel "텍스트 파일"@ko , "Text files"@en ;
+  skos:scopeNote "글자로 된 파일"@ko .
+mt:image a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ; skos:notation "image" ;
+  skos:prefLabel "이미지 파일"@ko , "Image files"@en ;
+  skos:scopeNote "그림 · 사진 파일"@ko .
+mt:audio a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ; skos:notation "audio" ;
+  skos:prefLabel "오디오 파일"@ko , "Audio"@en ;
+  skos:scopeNote "소리 파일"@ko .
+mt:video a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ; skos:notation "video" ;
+  skos:prefLabel "비디오 파일"@ko , "Video"@en ;
+  skos:scopeNote "영상 파일"@ko .
+mt:application a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ; skos:notation "application" ;
+  skos:prefLabel "응용 파일"@ko , "Application files"@en ;
+  skos:scopeNote "문서 · 압축 · 데이터 등 응용 프로그램 파일"@ko .
+mt:font a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ; skos:notation "font" ;
+  skos:prefLabel "폰트 파일"@ko , "Font"@en ;
+  skos:scopeNote "글꼴 파일"@ko .
+mt:model a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ; skos:notation "model" ;
+  skos:prefLabel "모델 파일"@ko , "Model"@en ;
+  skos:scopeNote "3차원 모델 파일"@ko .
+mt:multipart a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ; skos:notation "multipart" ;
+  skos:prefLabel "멀티파트"@ko , "Multipart"@en ;
+  skos:scopeNote "여러 부분을 묶은 전송 형식"@ko .
+mt:message a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ; skos:notation "message" ;
+  skos:prefLabel "메시지"@ko , "Message"@en ;
+  skos:scopeNote "메일 등 메시지 형식"@ko .
+mt:text-plain a skos:Concept ; skos:inScheme mt: ; skos:broader mt:text ; skos:notation "text/plain" ;
+  skos:prefLabel "일반 텍스트"@ko , "Plain text"@en ; skos:altLabel "TXT"@ko ;
+  skos:scopeNote "서식 없는 글자 파일 (.txt)"@ko .
+mt:text-html a skos:Concept ; skos:inScheme mt: ; skos:broader mt:text ; skos:notation "text/html" ;
+  skos:prefLabel "HTML 문서"@ko , "HTML"@en ;
+  skos:scopeNote "웹 문서 (.html)"@ko .
+mt:text-css a skos:Concept ; skos:inScheme mt: ; skos:broader mt:text ; skos:notation "text/css" ;
+  skos:prefLabel "CSS"@ko , "CSS"@en ;
+  skos:scopeNote "웹 스타일 시트 (.css)"@ko .
+mt:text-csv a skos:Concept ; skos:inScheme mt: ; skos:broader mt:text ; skos:notation "text/csv" ;
+  skos:prefLabel "CSV"@ko , "CSV"@en ; skos:altLabel "쉼표 구분 값"@ko ;
+  skos:scopeNote "쉼표로 나눈 표 데이터 (.csv)"@ko .
+mt:text-markdown a skos:Concept ; skos:inScheme mt: ; skos:broader mt:text ; skos:notation "text/markdown" ;
+  skos:prefLabel "마크다운"@ko , "Markdown"@en ; skos:altLabel "MD"@ko ;
+  skos:scopeNote "마크다운 문서 (.md)"@ko .
+mt:image-png a skos:Concept ; skos:inScheme mt: ; skos:broader mt:image ; skos:notation "image/png" ;
+  skos:prefLabel "PNG 이미지"@ko , "PNG"@en ;
+  skos:scopeNote "무손실 비트맵 이미지 (.png)"@ko .
+mt:image-jpeg a skos:Concept ; skos:inScheme mt: ; skos:broader mt:image ; skos:notation "image/jpeg" ;
+  skos:prefLabel "JPEG 이미지"@ko , "JPEG"@en ; skos:altLabel "JPG"@ko ;
+  skos:scopeNote "사진용 손실 압축 이미지 (.jpg)"@ko .
+mt:image-gif a skos:Concept ; skos:inScheme mt: ; skos:broader mt:image ; skos:notation "image/gif" ;
+  skos:prefLabel "GIF 이미지"@ko , "GIF"@en ;
+  skos:scopeNote "움직이는 비트맵 이미지 (.gif)"@ko .
+mt:image-svg a skos:Concept ; skos:inScheme mt: ; skos:broader mt:image ; skos:notation "image/svg+xml" ;
+  skos:prefLabel "SVG 이미지"@ko , "SVG"@en ; skos:altLabel "벡터 이미지"@ko ;
+  skos:scopeNote "벡터 그래픽 이미지 (.svg)"@ko .
+mt:image-webp a skos:Concept ; skos:inScheme mt: ; skos:broader mt:image ; skos:notation "image/webp" ;
+  skos:prefLabel "WebP 이미지"@ko , "WebP"@en ;
+  skos:scopeNote "웹용 이미지 (.webp)"@ko .
+mt:image-tiff a skos:Concept ; skos:inScheme mt: ; skos:broader mt:image ; skos:notation "image/tiff" ;
+  skos:prefLabel "TIFF 이미지"@ko , "TIFF"@en ;
+  skos:scopeNote "고품질 비트맵 이미지 (.tiff)"@ko .
+mt:image-bmp a skos:Concept ; skos:inScheme mt: ; skos:broader mt:image ; skos:notation "image/bmp" ;
+  skos:prefLabel "BMP 이미지"@ko , "BMP"@en ;
+  skos:scopeNote "비트맵 이미지 (.bmp)"@ko .
+mt:image-heic a skos:Concept ; skos:inScheme mt: ; skos:broader mt:image ; skos:notation "image/heic" ;
+  skos:prefLabel "HEIC 이미지"@ko , "HEIC"@en ;
+  skos:scopeNote "고효율 사진 이미지 (.heic)"@ko .
+mt:audio-mpeg a skos:Concept ; skos:inScheme mt: ; skos:broader mt:audio ; skos:notation "audio/mpeg" ;
+  skos:prefLabel "MP3 오디오"@ko , "MP3"@en ;
+  skos:scopeNote "손실 압축 음악 파일 (.mp3)"@ko .
+mt:audio-wav a skos:Concept ; skos:inScheme mt: ; skos:broader mt:audio ; skos:notation "audio/wav" ;
+  skos:prefLabel "WAV 오디오"@ko , "WAV"@en ;
+  skos:scopeNote "무압축 소리 파일 (.wav)"@ko .
+mt:audio-aac a skos:Concept ; skos:inScheme mt: ; skos:broader mt:audio ; skos:notation "audio/aac" ;
+  skos:prefLabel "AAC 오디오"@ko , "AAC"@en ;
+  skos:scopeNote "고효율 음악 파일 (.aac)"@ko .
+mt:audio-ogg a skos:Concept ; skos:inScheme mt: ; skos:broader mt:audio ; skos:notation "audio/ogg" ;
+  skos:prefLabel "OGG 오디오"@ko , "OGG"@en ;
+  skos:scopeNote "개방 음악 파일 (.ogg)"@ko .
+mt:audio-flac a skos:Concept ; skos:inScheme mt: ; skos:broader mt:audio ; skos:notation "audio/flac" ;
+  skos:prefLabel "FLAC 오디오"@ko , "FLAC"@en ;
+  skos:scopeNote "무손실 음악 파일 (.flac)"@ko .
+mt:video-mp4 a skos:Concept ; skos:inScheme mt: ; skos:broader mt:video ; skos:notation "video/mp4" ;
+  skos:prefLabel "MP4 비디오"@ko , "MP4"@en ;
+  skos:scopeNote "널리 쓰는 영상 파일 (.mp4)"@ko .
+mt:video-webm a skos:Concept ; skos:inScheme mt: ; skos:broader mt:video ; skos:notation "video/webm" ;
+  skos:prefLabel "WebM 비디오"@ko , "WebM"@en ;
+  skos:scopeNote "웹용 영상 파일 (.webm)"@ko .
+mt:video-avi a skos:Concept ; skos:inScheme mt: ; skos:broader mt:video ; skos:notation "video/x-msvideo" ;
+  skos:prefLabel "AVI 비디오"@ko , "AVI"@en ;
+  skos:scopeNote "윈도우 영상 파일 (.avi)"@ko .
+mt:video-mov a skos:Concept ; skos:inScheme mt: ; skos:broader mt:video ; skos:notation "video/quicktime" ;
+  skos:prefLabel "QuickTime 비디오"@ko , "QuickTime"@en ;
+  skos:scopeNote "애플 영상 파일 (.mov)"@ko .
+mt:video-mpeg a skos:Concept ; skos:inScheme mt: ; skos:broader mt:video ; skos:notation "video/mpeg" ;
+  skos:prefLabel "MPEG 비디오"@ko , "MPEG"@en ;
+  skos:scopeNote "MPEG 영상 파일 (.mpeg)"@ko .
+mt:app-pdf a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/pdf" ;
+  skos:prefLabel "PDF 문서"@ko , "PDF"@en ;
+  skos:scopeNote "고정 레이아웃 문서 (.pdf)"@ko .
+mt:app-zip a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/zip" ;
+  skos:prefLabel "ZIP 압축"@ko , "ZIP"@en ;
+  skos:scopeNote "압축 묶음 파일 (.zip)"@ko .
+mt:app-json a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/json" ;
+  skos:prefLabel "JSON 데이터"@ko , "JSON"@en ;
+  skos:scopeNote "구조화 데이터 (.json)"@ko .
+mt:app-xml a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/xml" ;
+  skos:prefLabel "XML 데이터"@ko , "XML"@en ;
+  skos:scopeNote "구조화 마크업 데이터 (.xml)"@ko .
+mt:app-doc a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/msword" ;
+  skos:prefLabel "MS Word 문서"@ko , "MS Word (legacy)"@en ;
+  skos:scopeNote "옛 워드 문서 (.doc)"@ko .
+mt:app-docx a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/vnd.openxmlformats-officedocument.wordprocessingml.document" ;
+  skos:prefLabel "Word 문서(.docx)"@ko , "Word (OOXML)"@en ;
+  skos:scopeNote "워드 문서 (.docx)"@ko .
+mt:app-xlsx a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" ;
+  skos:prefLabel "Excel 통합문서(.xlsx)"@ko , "Excel (OOXML)"@en ;
+  skos:scopeNote "엑셀 통합문서 (.xlsx)"@ko .
+mt:app-pptx a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/vnd.openxmlformats-officedocument.presentationml.presentation" ;
+  skos:prefLabel "PowerPoint(.pptx)"@ko , "PowerPoint (OOXML)"@en ;
+  skos:scopeNote "파워포인트 (.pptx)"@ko .
+mt:app-hwp a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/x-hwp" ;
+  skos:prefLabel "한글 문서(.hwp)"@ko , "Hancom HWP"@en ; skos:altLabel "HWP"@ko ;
+  skos:scopeNote "한컴 한글 문서 (.hwp, 사실상 표준 MIME)"@ko .
+mt:app-hwpx a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/hwp+zip" ;
+  skos:prefLabel "한글 문서(.hwpx)"@ko , "Hancom HWPX"@en ; skos:altLabel "HWPX"@ko ;
+  skos:scopeNote "한컴 한글 개방 문서 (.hwpx)"@ko .
+mt:app-7z a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/x-7z-compressed" ;
+  skos:prefLabel "7z 압축"@ko , "7-Zip"@en ;
+  skos:scopeNote "7z 압축 파일 (.7z)"@ko .
+mt:app-gzip a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/gzip" ;
+  skos:prefLabel "gzip 압축"@ko , "gzip"@en ;
+  skos:scopeNote "gzip 압축 파일 (.gz)"@ko .
+mt:app-tar a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/x-tar" ;
+  skos:prefLabel "tar 묶음"@ko , "tar"@en ;
+  skos:scopeNote "tar 묶음 파일 (.tar)"@ko .
+mt:app-rtf a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/rtf" ;
+  skos:prefLabel "서식 있는 텍스트(RTF)"@ko , "Rich Text Format"@en ; skos:altLabel "RTF"@ko ;
+  skos:scopeNote "서식 있는 글 문서 (.rtf)"@ko .
+mt:app-octet a skos:Concept ; skos:inScheme mt: ; skos:broader mt:application ; skos:notation "application/octet-stream" ;
+  skos:prefLabel "이진 파일"@ko , "Binary stream"@en ; skos:altLabel "옥텟 스트림"@ko ;
+  skos:scopeNote "형식을 모르는 이진 파일"@ko .
+mt:font-woff2 a skos:Concept ; skos:inScheme mt: ; skos:broader mt:font ; skos:notation "font/woff2" ;
+  skos:prefLabel "WOFF2 폰트"@ko , "WOFF2"@en ;
+  skos:scopeNote "웹 폰트 (.woff2)"@ko .
+mt:font-woff a skos:Concept ; skos:inScheme mt: ; skos:broader mt:font ; skos:notation "font/woff" ;
+  skos:prefLabel "WOFF 폰트"@ko , "WOFF"@en ;
+  skos:scopeNote "웹 폰트 (.woff)"@ko .
+mt:font-ttf a skos:Concept ; skos:inScheme mt: ; skos:broader mt:font ; skos:notation "font/ttf" ;
+  skos:prefLabel "TrueType 폰트"@ko , "TrueType"@en ;
+  skos:scopeNote "트루타입 글꼴 (.ttf)"@ko .
+mt:font-otf a skos:Concept ; skos:inScheme mt: ; skos:broader mt:font ; skos:notation "font/otf" ;
+  skos:prefLabel "OpenType 폰트"@ko , "OpenType"@en ;
+  skos:scopeNote "오픈타입 글꼴 (.otf)"@ko .
