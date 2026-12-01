@@ -12,8 +12,8 @@
       "mode": "apply",
       "version": "1",
       "url": "https://raw.githubusercontent.com/newshure/docdosum/main/vocab/industry.ttl",
-      "sha256": "52b107ed1ac5c0b47cec50e5d2cf52ca6070a171750735ab45a742ece677a585",
-      "size": 21854,
+      "sha256": "32751322d194cd22c0a0da70526561356f86b52a8c4440ebc72bb4b3a568615a",
+      "size": 21863,
       "concepts": 70,
       "langs": [
         "ko",
@@ -53,8 +53,42 @@
         "ko",
         "en"
       ]
+    },
+    {
+      "id": "docdosum-media-type",
+      "title": "파일 형식(미디어 유형)",
+      "publisher": "[독도-섬ᴷᴿ]",
+      "description": "파일의 형식으로 나눕니다: 텍스트 · 이미지 · 오디오 · 비디오 · 응용(PDF·Word·Excel·한글·압축) · 폰트. IANA 미디어 유형(공용) 기반.",
+      "home": "https://github.com/newshure/docdosum/blob/main/vocab/README.md",
+      "mode": "apply",
+      "version": "1",
+      "url": "https://raw.githubusercontent.com/newshure/docdosum/main/vocab/std-media-type.ttl",
+      "sha256": "6f05530fa057639433cc8a6036f783751d93725c77c23f548f002dd8b730b51f",
+      "size": 12086,
+      "concepts": 51,
+      "langs": [
+        "ko",
+        "en"
+      ]
+    },
+    {
+      "id": "docdosum-resource-type",
+      "title": "자료 형태",
+      "publisher": "[독도-섬ᴷᴿ]",
+      "description": "자료의 꼴로 나눕니다: 글 · 이미지 · 소리 · 동영상 · 데이터셋 · 소프트웨어 · 대화형 · 모음 등. DCMI Type Vocabulary(CC BY 4.0) 기반.",
+      "home": "https://github.com/newshure/docdosum/blob/main/vocab/README.md",
+      "mode": "apply",
+      "version": "1",
+      "url": "https://raw.githubusercontent.com/newshure/docdosum/main/vocab/std-resource-type.ttl",
+      "sha256": "eb759fab7d27163dbe5e1464eedac0beab7ab5bc495d5501b2953ac561ed2cc9",
+      "size": 4410,
+      "concepts": 12,
+      "langs": [
+        "ko",
+        "en"
+      ]
     }
   ]
 },
-"sig": "2xBYEVWr1emJmRBD7sKl6QGJYT7sVPMzsQ4UAg5Df3uNpU3Fk6NoX/4UQAPGVxnc6sFfxDHPYE4ap00noywVAA=="
+"sig": "4u3+AfoBmg8CO0AQNmIwcCtoEVO4grMkfPA9RQMR4uMZrCvN7sTj+oqEFyPQizEo0m2ZNyqFHowj8ZyPgsqRAA=="
 }
