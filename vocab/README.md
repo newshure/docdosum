@@ -7,9 +7,9 @@
 | 파일 | 체계 | 개념 | 언어 | 받으면 |
 |---|---|---|---|---|
 | `industry.ttl` | 산업 분야 | 70 | ko · en | 전부 들여옴 (apply) |
-| `doc-type.ttl` | 업무 문서 종류 | 44 | ko · en | 전부 들여옴 (apply) |
+| `doc-type.ttl` | 업무 문서 종류 | 46 | ko · en | 전부 들여옴 (apply) |
 | `system-type.ttl` | IT 시스템·솔루션 종류 | 43 | ko · en | 전부 들여옴 (apply) |
-| `tech.ttl` | 기술·도구 (Kubernetes·PostgreSQL 등) | 77 | ko · en | 전부 들여옴 (apply) |
+| `tech.ttl` | 기술·도구 (Kubernetes·PostgreSQL 등) | 81 | ko · en | 전부 들여옴 (apply) |
 | `std-media-type.ttl` | 파일 형식(미디어 유형) | 51 | ko · en | 전부 들여옴 (apply) |
 | `std-resource-type.ttl` | 자료 형태 | 12 | ko · en | 전부 들여옴 (apply) |
 
