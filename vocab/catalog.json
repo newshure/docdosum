@@ -29,9 +29,9 @@
       "mode": "apply",
       "version": "2",
       "url": "https://raw.githubusercontent.com/newshure/docdosum/main/vocab/doc-type.ttl",
-      "sha256": "aaa8b9125e4010cd18df511e46a2e0cd33bfd6d318904501e3d76a5f8f8ab19c",
-      "size": 14230,
-      "concepts": 44,
+      "sha256": "6da394155d0370bd50edadeb2e19a198be07b4ddbef4024e2f36667906cd3cfc",
+      "size": 14919,
+      "concepts": 46,
       "langs": [
         "ko",
         "en"
@@ -63,9 +63,9 @@
       "mode": "apply",
       "version": "1",
       "url": "https://raw.githubusercontent.com/newshure/docdosum/main/vocab/tech.ttl",
-      "sha256": "a7ff79d67d8f6f97bafe2d3958d06689e44bb2b58647674dd1a06d9549730dc6",
-      "size": 20834,
-      "concepts": 77,
+      "sha256": "c04293528f702ddda6809726e9c2b09f8dbf0e6d9dead2bc030fde3f9ef74bb6",
+      "size": 22034,
+      "concepts": 81,
       "langs": [
         "ko",
         "en"
@@ -107,5 +107,5 @@
     }
   ]
 },
-"sig": "PBds9zcCH3xAw0dZZPsGQRkwFour+orQOcDhCsZ6jpYN+bbyXG0gcRBxLXUeNvWQf6kqktJ1Cr9XvlhuJX5bCg=="
+"sig": "zfOf58/fjqvfMvKpJZaehbTIESQH8TXP3SGa+kzePXzPWSJsa0qs1vNDcyi1l3biQxwMkVri3pNltD6RPLWnDQ=="
 }
