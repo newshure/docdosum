@@ -132,7 +132,7 @@ dt:sop a skos:Concept ; skos:inScheme dt: ; skos:broader dt:reference ; skos:not
   skos:prefLabel "업무 절차서"@ko , "Standard operating procedure"@en ; skos:altLabel "표준 운영 절차"@ko , "SOP"@ko ;
   skos:scopeNote "일을 하는 차례를 정한 문서"@ko ; skos:exactMatch wd:Q702761 .
 dt:manual a skos:Concept ; skos:inScheme dt: ; skos:broader dt:reference ; skos:notation "DT-6.3" ;
-  skos:prefLabel "매뉴얼"@ko , "Manual"@en ; skos:altLabel "사용 설명서"@ko , "설명서"@ko , "안내서"@ko ;
+  skos:prefLabel "매뉴얼"@ko , "Manual"@en ; skos:altLabel "사용 설명서"@ko , "설명서"@ko , "안내서"@ko , "사용법"@ko , "가이드"@ko ;
   skos:scopeNote "제품 · 시스템을 쓰는 법"@ko ; skos:exactMatch wd:Q1057179 .
 dt:specification a skos:Concept ; skos:inScheme dt: ; skos:broader dt:reference ; skos:notation "DT-6.4" ;
   skos:prefLabel "명세서"@ko , "Specification"@en ; skos:altLabel "사양서"@ko , "규격서"@ko , "스펙"@ko ;
@@ -160,3 +160,9 @@ dt:application a skos:Concept ; skos:inScheme dt: ; skos:broader dt:records ; sk
 dt:form a skos:Concept ; skos:inScheme dt: ; skos:broader dt:records ; skos:notation "DT-7.4" ;
   skos:prefLabel "서식"@ko , "Form template"@en ; skos:altLabel "양식"@ko , "템플릿"@ko ;
   skos:scopeNote "빈칸을 채워 쓰도록 만든 틀 (채우기 전)"@ko .
+dt:job-description a skos:Concept ; skos:inScheme dt: ; skos:broader dt:records ; skos:notation "DT-7.5" ;
+  skos:prefLabel "직무기술서"@ko , "Job description"@en ; skos:altLabel "JD"@ko , "직무 설명"@ko , "직무 상세"@ko ;
+  skos:scopeNote "채용 · 배치할 직무의 역할 · 책임 · 자격을 적은 문서"@ko .
+dt:qualification a skos:Concept ; skos:inScheme dt: ; skos:broader dt:records ; skos:notation "DT-7.6" ;
+  skos:prefLabel "자격증"@ko , "Qualification certificate"@en ; skos:altLabel "면허증"@ko , "자격 인증서"@ko , "국가자격"@ko ;
+  skos:scopeNote "자격 · 면허를 땄음을 증명하는 문서"@ko .
