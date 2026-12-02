@@ -123,7 +123,7 @@ sys:cloud a skos:Concept ; skos:inScheme sys: ; skos:broader sys:infra ; skos:no
   skos:prefLabel "클라우드"@ko , "Cloud"@en ; skos:altLabel "IaaS"@ko , "PaaS"@ko , "SaaS"@ko ;
   skos:scopeNote "인터넷으로 빌려 쓰는 컴퓨팅 자원"@ko .
 sys:virtualization a skos:Concept ; skos:inScheme sys: ; skos:broader sys:infra ; skos:notation "SYS-7.2" ;
-  skos:prefLabel "가상화·컨테이너"@ko , "Virtualization and containers"@en ; skos:altLabel "가상머신"@ko , "쿠버네티스"@ko ;
+  skos:prefLabel "가상화·컨테이너"@ko , "Virtualization and containers"@en ; skos:altLabel "가상머신"@ko , "하이퍼바이저"@ko ;
   skos:scopeNote "서버를 가상으로 나누거나 컨테이너로 돌리는 기술"@ko .
 sys:monitoring a skos:Concept ; skos:inScheme sys: ; skos:broader sys:infra ; skos:notation "SYS-7.3" ;
   skos:prefLabel "모니터링"@ko , "Monitoring"@en ; skos:altLabel "APM"@ko , "관제"@ko ;
