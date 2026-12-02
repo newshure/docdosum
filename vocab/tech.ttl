@@ -264,3 +264,17 @@ te:langchain a skos:Concept ; skos:inScheme te: ; skos:broader te:aiml ; skos:no
 te:ollama a skos:Concept ; skos:inScheme te: ; skos:broader te:aiml ; skos:notation "TE-10.6" ;
   skos:prefLabel "Ollama"@ko , "Ollama"@en ; skos:altLabel "올라마"@ko ;
   skos:scopeNote "로컬에서 LLM 을 돌리는 도구"@ko .
+
+# ---- 11. AI 기법·개념 ----
+te:aitech a skos:Concept ; skos:inScheme te: ; skos:topConceptOf te: ; skos:notation "TE-11" ;
+  skos:prefLabel "AI 기법"@ko , "AI techniques"@en ; skos:altLabel "인공지능 기법"@ko ;
+  skos:scopeNote "인공지능을 만들고 쓰는 방법 · 개념 (도구가 아닌 기법)"@ko .
+te:genai a skos:Concept ; skos:inScheme te: ; skos:broader te:aitech ; skos:notation "TE-11.1" ;
+  skos:prefLabel "생성형 AI"@ko , "Generative AI"@en ; skos:altLabel "제너러티브 AI"@ko ;
+  skos:scopeNote "글 · 그림 · 소리 등을 만들어 내는 인공지능"@ko .
+te:llm a skos:Concept ; skos:inScheme te: ; skos:broader te:genai ; skos:notation "TE-11.2" ;
+  skos:prefLabel "LLM"@ko , "Large language model"@en ; skos:altLabel "거대 언어 모델"@ko , "대규모 언어 모델"@ko ;
+  skos:scopeNote "대량의 글로 학습한 큰 언어 모델"@ko .
+te:rag a skos:Concept ; skos:inScheme te: ; skos:broader te:aitech ; skos:notation "TE-11.3" ;
+  skos:prefLabel "RAG"@ko , "Retrieval-augmented generation"@en ; skos:altLabel "검색 증강 생성"@ko ;
+  skos:scopeNote "검색으로 근거 자료를 찾아 함께 넣어 답을 만드는 기법"@ko .
