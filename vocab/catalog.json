@@ -46,9 +46,26 @@
       "mode": "apply",
       "version": "1",
       "url": "https://raw.githubusercontent.com/newshure/docdosum/main/vocab/system-type.ttl",
-      "sha256": "08bd427bbd9e35e59c8109e20e1b66d6de0b1017fe4355d5938260a7c921abda",
-      "size": 13867,
+      "sha256": "a41f6262083e06da937e946d243095394f5869d1ac336e042b72f4d61fdcd11a",
+      "size": 13870,
       "concepts": 43,
+      "langs": [
+        "ko",
+        "en"
+      ]
+    },
+    {
+      "id": "docdosum-tech",
+      "title": "기술·도구",
+      "publisher": "[독도-섬ᴷᴿ]",
+      "description": "구체적인 기술 · 제품 · 도구로 나눕니다: 프로그래밍 언어 · 프런트엔드 · 백엔드 · 데이터베이스(PostgreSQL) · 컨테이너(Docker·Kubernetes) · 클라우드(AWS) · 운영체제(Linux) · DevOps(Git·Jenkins) · AI/ML(PyTorch).",
+      "home": "https://github.com/newshure/docdosum/blob/main/vocab/README.md",
+      "mode": "apply",
+      "version": "1",
+      "url": "https://raw.githubusercontent.com/newshure/docdosum/main/vocab/tech.ttl",
+      "sha256": "a7ff79d67d8f6f97bafe2d3958d06689e44bb2b58647674dd1a06d9549730dc6",
+      "size": 20834,
+      "concepts": 77,
       "langs": [
         "ko",
         "en"
@@ -90,5 +107,5 @@
     }
   ]
 },
-"sig": "4u3+AfoBmg8CO0AQNmIwcCtoEVO4grMkfPA9RQMR4uMZrCvN7sTj+oqEFyPQizEo0m2ZNyqFHowj8ZyPgsqRAA=="
+"sig": "PBds9zcCH3xAw0dZZPsGQRkwFour+orQOcDhCsZ6jpYN+bbyXG0gcRBxLXUeNvWQf6kqktJ1Cr9XvlhuJX5bCg=="
 }
