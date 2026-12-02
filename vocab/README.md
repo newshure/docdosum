@@ -9,11 +9,12 @@
 | `industry.ttl` | 산업 분야 | 70 | ko · en | 전부 들여옴 (apply) |
 | `doc-type.ttl` | 업무 문서 종류 | 44 | ko · en | 전부 들여옴 (apply) |
 | `system-type.ttl` | IT 시스템·솔루션 종류 | 43 | ko · en | 전부 들여옴 (apply) |
+| `tech.ttl` | 기술·도구 (Kubernetes·PostgreSQL 등) | 77 | ko · en | 전부 들여옴 (apply) |
 | `std-media-type.ttl` | 파일 형식(미디어 유형) | 51 | ko · en | 전부 들여옴 (apply) |
 | `std-resource-type.ttl` | 자료 형태 | 12 | ko · en | 전부 들여옴 (apply) |
 
 `std-*` 는 공개·허용형 표준에서 뽑은 코드 어휘로, `scripts/genvocab` 생성기로 만듭니다(손으로 고치지 않음).
-`industry` · `doc-type` · `system-type` 은 독도-섬이 직접 지은 분류입니다.
+`industry` · `doc-type` · `system-type` · `tech` 는 독도-섬이 직접 지은 분류입니다 (`tech` 의 제품명은 각 소유자의 고유 명칭 · 상표).
 
 - 형식: W3C SKOS (Turtle). 개념마다 대표 이름 하나(ko·en), 상위 개념 하나 (ISO 25964 의 원칙).
 - 세 체계는 이름이 서로 겹치지 않아, 모두 받아도 한 보관소 안에서 충돌하지 않습니다.
