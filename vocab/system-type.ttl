@@ -100,6 +100,12 @@ sys:etl a skos:Concept ; skos:inScheme sys: ; skos:broader sys:data ; skos:notat
 sys:aiplatform a skos:Concept ; skos:inScheme sys: ; skos:broader sys:data ; skos:notation "SYS-5.5" ;
   skos:prefLabel "AI 플랫폼"@ko , "AI platform"@en ; skos:altLabel "머신러닝 플랫폼"@ko , "MLOps"@ko ;
   skos:scopeNote "인공지능 모델을 학습 · 서비스하는 시스템"@ko .
+sys:hadoop a skos:Concept ; skos:inScheme sys: ; skos:broader sys:data ; skos:notation "SYS-5.6" ;
+  skos:prefLabel "빅데이터·하둡 에코시스템"@ko , "Big data and Hadoop ecosystem"@en ; skos:altLabel "하둡"@ko , "Hadoop"@ko , "빅데이터 플랫폼"@ko ;
+  skos:scopeNote "대용량 데이터를 여러 서버에 나눠 저장 · 처리하는 하둡 기반 빅데이터 플랫폼과 그 주변 도구 묶음"@ko .
+sys:cloudera a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1" ;
+  skos:prefLabel "클라우데라"@ko , "Cloudera"@en ; skos:altLabel "Cloudera"@ko , "CDH"@ko , "CDP"@ko ;
+  skos:scopeNote "하둡 에코시스템을 묶어 배포 · 관리하는 상용 데이터 플랫폼 (CDH, CDP)"@ko .
 
 # ---- 6. 협업·커뮤니케이션 ----
 sys:collab a skos:Concept ; skos:inScheme sys: ; skos:topConceptOf sys: ; skos:notation "SYS-6" ;
