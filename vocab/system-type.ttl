@@ -100,12 +100,99 @@ sys:etl a skos:Concept ; skos:inScheme sys: ; skos:broader sys:data ; skos:notat
 sys:aiplatform a skos:Concept ; skos:inScheme sys: ; skos:broader sys:data ; skos:notation "SYS-5.5" ;
   skos:prefLabel "AI 플랫폼"@ko , "AI platform"@en ; skos:altLabel "머신러닝 플랫폼"@ko , "MLOps"@ko ;
   skos:scopeNote "인공지능 모델을 학습 · 서비스하는 시스템"@ko .
-sys:hadoop a skos:Concept ; skos:inScheme sys: ; skos:broader sys:data ; skos:notation "SYS-5.6" ;
-  skos:prefLabel "빅데이터·하둡 에코시스템"@ko , "Big data and Hadoop ecosystem"@en ; skos:altLabel "하둡"@ko , "Hadoop"@ko , "빅데이터 플랫폼"@ko ;
-  skos:scopeNote "대용량 데이터를 여러 서버에 나눠 저장 · 처리하는 하둡 기반 빅데이터 플랫폼과 그 주변 도구 묶음"@ko .
-sys:cloudera a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1" ;
-  skos:prefLabel "클라우데라"@ko , "Cloudera"@en ; skos:altLabel "Cloudera"@ko , "CDH"@ko , "CDP"@ko ;
-  skos:scopeNote "하둡 에코시스템을 묶어 배포 · 관리하는 상용 데이터 플랫폼 (CDH, CDP)"@ko .
+sys:bigdata a skos:Concept ; skos:inScheme sys: ; skos:broader sys:data ; skos:notation "SYS-5.6" ;
+  skos:prefLabel "빅데이터"@ko , "Big data"@en ; skos:altLabel "빅데이터 플랫폼"@ko ;
+  skos:scopeNote "대용량 데이터를 여러 서버에 나눠 저장 · 처리 · 분석하는 기술과 플랫폼"@ko .
+sys:hadoop a skos:Concept ; skos:inScheme sys: ; skos:broader sys:bigdata ; skos:notation "SYS-5.6.1" ;
+  skos:prefLabel "하둡 에코시스템"@ko , "Hadoop ecosystem"@en ; skos:altLabel "하둡 생태계"@ko , "Hadoop eco system"@ko ;
+  skos:scopeNote "하둡을 중심으로 저장 · 처리 · 관리 도구를 모은 오픈소스 묶음과 그 배포판"@ko .
+sys:apache-hadoop a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.1" ;
+  skos:prefLabel "하둡(Apache Hadoop)"@ko , "Apache Hadoop"@en ; skos:altLabel "하둡"@ko , "Hadoop"@ko ;
+  skos:scopeNote "대용량 데이터를 여러 서버에 나눠 저장 · 처리하는 아파치 오픈소스 프레임워크 (HDFS, YARN, MapReduce 로 이뤄짐)"@ko .
+sys:hdfs a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.2" ;
+  skos:prefLabel "하둡 분산 파일 시스템(HDFS)"@ko , "Hadoop Distributed File System"@en ; skos:altLabel "HDFS"@ko ;
+  skos:scopeNote "여러 서버의 디스크를 묶어 큰 파일을 나눠 저장하는 분산 파일 시스템"@ko .
+sys:yarn a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.3" ;
+  skos:prefLabel "얀(YARN)"@ko , "Apache Hadoop YARN"@en ; skos:altLabel "YARN"@ko ;
+  skos:scopeNote "클러스터의 자원을 나누고 작업 실행을 조정하는 계층"@ko .
+sys:mapreduce a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.4" ;
+  skos:prefLabel "맵리듀스(MapReduce)"@ko , "Hadoop MapReduce"@en ; skos:altLabel "MapReduce"@ko ;
+  skos:scopeNote "큰 데이터를 나눠 병렬로 처리하는 처리 방식과 엔진"@ko .
+sys:hive a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.5" ;
+  skos:prefLabel "하이브(Hive)"@ko , "Apache Hive"@en ; skos:altLabel "Hive"@ko ;
+  skos:scopeNote "하둡 데이터를 SQL 로 요약 · 조회하는 데이터 웨어하우스 도구"@ko .
+sys:hbase a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.6" ;
+  skos:prefLabel "에이치베이스(HBase)"@ko , "Apache HBase"@en ; skos:altLabel "HBase"@ko ;
+  skos:scopeNote "대용량 표 형태 데이터를 읽고 쓰는 분산 데이터베이스"@ko .
+sys:spark a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.7" ;
+  skos:prefLabel "스파크(Spark)"@ko , "Apache Spark"@en ; skos:altLabel "Spark"@ko ;
+  skos:scopeNote "대용량 데이터를 빠르게 처리 · 분석하는 처리 엔진"@ko .
+sys:zookeeper a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.8" ;
+  skos:prefLabel "주키퍼(ZooKeeper)"@ko , "Apache ZooKeeper"@en ; skos:altLabel "ZooKeeper"@ko ;
+  skos:scopeNote "분산 시스템의 설정 · 상태 · 순서를 조율하는 서비스"@ko .
+sys:ambari a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.9" ;
+  skos:prefLabel "암바리(Ambari)"@ko , "Apache Ambari"@en ; skos:altLabel "Ambari"@ko ;
+  skos:scopeNote "하둡 클러스터를 설치 · 관리 · 감시하는 웹 도구"@ko .
+sys:ozone a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.10" ;
+  skos:prefLabel "오존(Ozone)"@ko , "Apache Ozone"@en ; skos:altLabel "Ozone"@ko ;
+  skos:scopeNote "하둡용 분산 객체 저장소"@ko .
+sys:kafka a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.11" ;
+  skos:prefLabel "카프카(Kafka)"@ko , "Apache Kafka"@en ; skos:altLabel "Kafka"@ko ;
+  skos:scopeNote "실시간 데이터 흐름을 주고받는 분산 메시지 · 스트리밍 플랫폼"@ko .
+sys:impala a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.12" ;
+  skos:prefLabel "임팔라(Impala)"@ko , "Apache Impala"@en ; skos:altLabel "Impala"@ko ;
+  skos:scopeNote "하둡 데이터를 SQL 로 빠르게 조회하는 질의 엔진"@ko .
+sys:oozie a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.13" ;
+  skos:prefLabel "우지(Oozie)"@ko , "Apache Oozie"@en ; skos:altLabel "Oozie"@ko ;
+  skos:scopeNote "하둡 작업의 순서와 일정을 짜는 워크플로 도구"@ko .
+sys:pig a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.14" ;
+  skos:prefLabel "피그(Pig)"@ko , "Apache Pig"@en ; skos:altLabel "Pig"@ko ;
+  skos:scopeNote "하둡 데이터를 스크립트로 변환 · 분석하는 도구"@ko .
+sys:sqoop a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.15" ;
+  skos:prefLabel "스쿱(Sqoop)"@ko , "Apache Sqoop"@en ; skos:altLabel "Sqoop"@ko ;
+  skos:scopeNote "하둡과 관계형 데이터베이스 사이에서 데이터를 옮기는 도구"@ko .
+sys:cloudera a skos:Concept ; skos:inScheme sys: ; skos:broader sys:hadoop ; skos:notation "SYS-5.6.1.16" ;
+  skos:prefLabel "클라우데라"@ko , "Cloudera"@en ; skos:altLabel "Cloudera"@ko ;
+  skos:scopeNote "하둡 배포판과 데이터 플랫폼을 내놓는 회사와 그 제품군 (호턴웍스와 합쳐짐)"@ko .
+sys:cdp a skos:Concept ; skos:inScheme sys: ; skos:broader sys:cloudera ; skos:notation "SYS-5.6.1.16.1" ;
+  skos:prefLabel "클라우데라 데이터 플랫폼(CDP)"@ko , "Cloudera Data Platform"@en ; skos:altLabel "CDP"@ko , "CDP Public Cloud"@ko , "CDP Private Cloud"@ko ;
+  skos:scopeNote "클라우데라의 통합 데이터 플랫폼. 클라우드형(Public Cloud)과 사내 설치형(Private Cloud)이 있음"@ko .
+sys:cdh a skos:Concept ; skos:inScheme sys: ; skos:broader sys:cloudera ; skos:notation "SYS-5.6.1.16.2" ;
+  skos:prefLabel "클라우데라 하둡 배포판(CDH)"@ko , "Cloudera Distribution of Apache Hadoop"@en ; skos:altLabel "CDH"@ko ;
+  skos:scopeNote "CDP 이전의 클라우데라 하둡 배포판. 지원이 끝난 판이 있음"@ko .
+sys:hdp a skos:Concept ; skos:inScheme sys: ; skos:broader sys:cloudera ; skos:notation "SYS-5.6.1.16.3" ;
+  skos:prefLabel "호턴웍스 데이터 플랫폼(HDP)"@ko , "Hortonworks Data Platform"@en ; skos:altLabel "HDP"@ko , "호턴웍스"@ko , "Hortonworks"@ko ;
+  skos:scopeNote "호턴웍스의 하둡 배포판. 호턴웍스가 클라우데라와 합쳐진 뒤 CDP 로 옮겨 가는 예전 제품"@ko .
+sys:cloudera-manager a skos:Concept ; skos:inScheme sys: ; skos:broader sys:cloudera ; skos:notation "SYS-5.6.1.16.4" ;
+  skos:prefLabel "클라우데라 매니저"@ko , "Cloudera Manager"@en ; skos:altLabel "CM"@ko ;
+  skos:scopeNote "클라우데라 클러스터를 설치 · 설정 · 감시하는 관리 도구"@ko .
+sys:cdw a skos:Concept ; skos:inScheme sys: ; skos:broader sys:cloudera ; skos:notation "SYS-5.6.1.16.5" ;
+  skos:prefLabel "클라우데라 데이터 웨어하우스(CDW)"@ko , "Cloudera Data Warehouse"@en ; skos:altLabel "CDW"@ko ;
+  skos:scopeNote "SQL 분석에 쓰는 데이터 웨어하우스 서비스"@ko .
+sys:cde a skos:Concept ; skos:inScheme sys: ; skos:broader sys:cloudera ; skos:notation "SYS-5.6.1.16.6" ;
+  skos:prefLabel "클라우데라 데이터 엔지니어링(CDE)"@ko , "Cloudera Data Engineering"@en ; skos:altLabel "CDE"@ko ;
+  skos:scopeNote "데이터 파이프라인 · 스파크 작업을 만들고 돌리는 서비스"@ko .
+sys:cloudera-ai a skos:Concept ; skos:inScheme sys: ; skos:broader sys:cloudera ; skos:notation "SYS-5.6.1.16.7" ;
+  skos:prefLabel "클라우데라 AI"@ko , "Cloudera AI"@en ; skos:altLabel "Cloudera Machine Learning"@ko , "CML"@ko ;
+  skos:scopeNote "머신러닝 모델을 만들고 서비스하는 서비스. 예전 이름은 Cloudera Machine Learning(CML)"@ko .
+sys:cdf a skos:Concept ; skos:inScheme sys: ; skos:broader sys:cloudera ; skos:notation "SYS-5.6.1.16.8" ;
+  skos:prefLabel "클라우데라 데이터플로(CDF)"@ko , "Cloudera DataFlow"@en ; skos:altLabel "CDF"@ko , "Cloudera Data Flow"@ko ;
+  skos:scopeNote "데이터를 모으고 옮기는 흐름을 만들고 돌리는 서비스"@ko .
+sys:cod a skos:Concept ; skos:inScheme sys: ; skos:broader sys:cloudera ; skos:notation "SYS-5.6.1.16.9" ;
+  skos:prefLabel "클라우데라 운영 데이터베이스(COD)"@ko , "Cloudera Operational Database"@en ; skos:altLabel "COD"@ko ;
+  skos:scopeNote "업무 처리에 쓰는 운영 데이터베이스 서비스"@ko .
+sys:cloudera-catalog a skos:Concept ; skos:inScheme sys: ; skos:broader sys:cloudera ; skos:notation "SYS-5.6.1.16.10" ;
+  skos:prefLabel "클라우데라 데이터 카탈로그"@ko , "Cloudera Data Catalog"@en ;
+  skos:scopeNote "데이터 자산을 찾고 분류 · 관리하는 서비스"@ko .
+sys:cloudera-viz a skos:Concept ; skos:inScheme sys: ; skos:broader sys:cloudera ; skos:notation "SYS-5.6.1.16.11" ;
+  skos:prefLabel "클라우데라 데이터 시각화"@ko , "Cloudera Data Visualization"@en ;
+  skos:scopeNote "데이터를 그래프 · 대시보드로 보여 주는 도구"@ko .
+sys:cloudera-observability a skos:Concept ; skos:inScheme sys: ; skos:broader sys:cloudera ; skos:notation "SYS-5.6.1.16.12" ;
+  skos:prefLabel "클라우데라 옵저버빌리티"@ko , "Cloudera Observability"@en ;
+  skos:scopeNote "클러스터와 작업의 상태 · 성능을 살피는 도구"@ko .
+sys:cloudera-datahub a skos:Concept ; skos:inScheme sys: ; skos:broader sys:cloudera ; skos:notation "SYS-5.6.1.16.13" ;
+  skos:prefLabel "클라우데라 데이터 허브"@ko , "Cloudera Data Hub"@en ;
+  skos:scopeNote "클라우드에서 용도별 클러스터를 띄우는 서비스"@ko .
 
 # ---- 6. 협업·커뮤니케이션 ----
 sys:collab a skos:Concept ; skos:inScheme sys: ; skos:topConceptOf sys: ; skos:notation "SYS-6" ;
